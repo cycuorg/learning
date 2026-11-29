@@ -20,6 +20,7 @@
 
 
 
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>recipes: <a href="https://cycu.org/recipes">https://cycu.org/recipes</a> (食譜)</p>
@@ -31,6 +32,7 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h2>大學</h2>
+
 
 
 
@@ -5971,6 +5973,7 @@ Age 22
 
 
 
+
 <p><a href="https://www.merriam-webster.com/dictionary/diatribe">diatribe</a></p>
 <ol>
 <li>a bitter and abusive speech or piece of writing</li>
@@ -6598,8 +6601,9 @@ Age 22
 </ol>
 <p>特別值得注意的是：不要把 diatribe 的三種定義全部理解成「辱罵」。第一種著重憤怒與攻擊，第二種著重反諷與諷刺，第三種則是歷史上的冗長論述之意。</p>
 <h1>mp3</h1>
-<p><a href="/downloads/pdf_html_txt_to_mp3.py">pdf_html_txt_to_mp3.py</a> 可以將 <a href="/downloads/diatribe.txt">diatribe.txt</a> 轉為:<br><audio id="local-soong" src="https://cycu.org/learning/downloads/diatribe_1.mp3"></audio> <a onclick="document.getElementById('local-soong').play();" style="text-decoration: underline; color: blue; cursor: pointer;">diatribe_1.mp3<br></a></p>
+<p><a href="/downloads/pdf_html_txt_to_mp3.py">pdf_html_txt_to_mp3.py</a> 可以將 <a href="/downloads/diatribe.txt">diatribe.txt</a> 轉為:<audio id="local-soong" src="https://cycu.org/learning/downloads/diatribe_1.mp3"></audio> <a onclick="document.getElementById('local-soong').play();" style="text-decoration: underline; color: blue; cursor: pointer;">diatribe_1.mp3<br></a></p>
 <h1>啟動</h1>
+
 
 
 
@@ -6931,6 +6935,7 @@ EXIT
 </pre>
 <p><br></p>
 <h1>藍芽喇叭</h1>
+
 
 
 
@@ -7581,6 +7586,7 @@ SPK- ───────── 喇叭 -
 
 
 
+
 <p>列出目前 cp 值最高的主動式喇叭五套，單價在台幣兩萬以內，並詳細分析各套特點以及入選原因。</p>
 <h4><strong>2026 年 CP 值最高的五套主動式喇叭推薦</strong></h4>
 <p>如果預算設定在 <strong>新台幣 20,000 元以內（一套左右聲道、一對喇叭）</strong>，目前值得優先考慮的產品，不應只看輸出瓦數或品牌知名度，而應該綜合以下條件：</p>
@@ -8090,6 +8096,7 @@ SPK- ───────── 喇叭 -
 
 
 
+
 <p>EDIFIER S3000MKII 深度解析：設計架構、單體技術、音質特性與實際評價</p>
 <p>值得深入考慮的 Hi-Fi 主動式喇叭 2.0 聲道 256W RMS</p>
 <p>EDIFIER S3000MKII 是一款值得認真研究的產品，原因不只是它標示了 256W 功率，而是它把幾種原本常見於不同價位音響系統的設計整合在一起：</p>
@@ -8446,6 +8453,7 @@ SPK- ───────── 喇叭 -
 </ol>
 <p>因為這會直接影響你是否需要再花費數千至上萬元購買 DAC，也能避免重複投資。</p>
 <h1>擴音機</h1>
+
 
 
 
@@ -9563,6 +9571,7 @@ SPK- ───────── 喇叭 -
 
 
 
+
 <h4>高 CP 值 D 類音響擴大機與喇叭推薦、比較及購買指南</h4>
 <p>如果要自己組裝一套音質好、價格合理、可以長期使用的桌上型或家庭音響， D 類（Class D）擴大機是目前 DIY 最值得考慮的選擇之一。</p>
 <p>不過，選擇 D 類擴大機時，有一個很重要的觀念：</p>
@@ -10450,6 +10459,7 @@ SPK- ───────── 喇叭 -
 
 
 
+
 <p>首先要釐清一個容易混淆的地方：O-NOORUS A80 與 AIYIMA A80 是兩台不同的擴大機。兩者都叫 A80，但使用的擴大晶片、輸入介面、輸出功率與產品定位都不同。</p>
 <p>如果你指的是 O-NOORUS A80（Infineon MA12070），它是一台體積很小、具備 USB-C、藍牙、RCA、超低音輸出的 D 類綜合擴大機；如果你指的是 AIYIMA A80（TI TPA3255），則是功率與數位輸入規格更高、功能更完整的另一個級別。以下會以 O-NOORUS A80 為主角，並把兩者分開比較，避免買錯。</p>
 <h4>一、O-NOORUS A80：小體積、功能完整的入門 Hi-Fi 擴大機</h4>
@@ -11059,8 +11069,10 @@ SPK- ───────── 喇叭 -
 
 
 
+
 <p><a href="https://www.amazon.com/dp/B0F8PNFBTL">Sony SS-CS5M2 on Amazon</a></p>
 <h1>Rust</h1>
+
 
 
 
@@ -11312,6 +11324,7 @@ cd hello_rust
 </table>
 <p>官方教材已經更新到 Rust 2024 Edition，建議優先使用新版內容，不要只依賴數年前的舊版 PDF。</p>
 <h2>mp3 播放器</h2>
+
 
 
 
