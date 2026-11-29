@@ -1,0 +1,822 @@
+eulogy
+
+eulogy:
+
+    a commendatory oration or writing especially in honor of one deceased
+    high praise
+
+這兩組英文詞句實際上是同一個英文單字的兩種釋義，這個單字是 eulogy（頌詞、悼詞、頌揚之辭）。
+
+以下從字源、文法結構、單字解析、語意層次、使用情境及例句等方面，作完整而深入的說明。
+一、核心單字：Eulogy
+eulogy
+
+名詞 Noun正式用語 Formal
+
+KK 音標： /ˈjuː.lə.dʒi/
+
+中文主要意思：
+
+    頌詞、讚美詞：對某人或某事表達高度讚揚的言辭。
+    悼詞、追悼詞：尤其指為已故者所作的讚頌性演說或文章。
+    高度讚揚、極力稱頌：對某人的品格、成就或貢獻給予崇高評價。
+
+二、第一組釋義的詳細解析
+
+原文：
+
+a commendatory oration or writing especially in honor of one deceased
+
+這是一個相當典型的英英字典定義。可以拆成四個部分理解。
+1. a commendatory
+
+    a：一個、一篇、一種。
+    commendatory：讚揚的、稱頌的、表揚性的。
+
+commendatory 是形容詞，源自動詞 commend。
+
+相關單字：
+單字	詞性	中文意思
+commend	v.	稱讚、讚揚、推薦
+commendation	n.	稱讚、表揚、嘉獎
+commendatory	adj.	表揚性的、讚美性的
+commendable	adj.	值得稱讚的、可嘉的
+
+注意以下兩個形容詞的差異：
+
+    commendatory：具有讚揚性質的，著重表達讚美的內容或形式。
+    commendable：值得讚揚的，著重某件事情本身具有值得肯定的價值。
+
+例句：
+
+    His courage is commendable. 他的勇氣值得稱讚。
+
+    She wrote a commendatory article about the scientist. 她寫了一篇讚揚這位科學家的文章。
+
+2. oration
+
+oration 是名詞，意思是：
+
+    演說
+    演講
+    正式講詞
+    慷慨激昂或莊重的公開演說
+
+它通常比一般的 speech 更正式，帶有修辭性、儀式性或莊嚴的色彩。
+
+比較：
+單字	中文意思	語氣與使用情境
+speech	演講、講話	最一般、使用範圍廣
+address	正式演說	通常具有正式場合或特定對象
+oration	演說、講詞	莊嚴、正式、具有修辭色彩
+lecture	講課、演講	著重知識傳授
+sermon	布道、講道	宗教場合常用
+
+例句：
+
+The president delivered a moving oration at the memorial service.
+
+總統在追思會上發表了一篇感人的演說。
+
+其中：
+
+    deliver an oration：發表演說
+    moving：感人的
+    memorial service：追思會、紀念儀式
+
+3. or writing
+
+這裡的 or 是連接詞，表示「或者」。
+
+writing 是名詞，意思是書寫的文字、文章或作品。
+
+因此：
+
+oration or writing
+
+就是：
+
+「演說或文字作品」。
+
+這個部分說明 eulogy 不一定是口頭發表的，也可以是書面形式。
+
+例如：
+
+    在葬禮上發表的追悼演說。
+    報紙上刊登的紀念文章。
+    為紀念某位偉人而寫的頌詞。
+    對某位已故人物的生平及貢獻所作的讚揚文字。
+
+4. especially in honor of one deceased
+
+這是整個定義中最重要的部分。
+
+especially：尤其、特別是。
+
+in honor of：為了紀念、向……致敬、以表彰……。
+
+這個片語非常重要，常見於正式英文。
+
+例如：
+
+    A ceremony was held in honor of the fallen soldiers. 舉行了一場儀式，以紀念陣亡將士。
+
+    The scholarship was established in honor of her father. 這項獎學金是為了紀念她的父親而設立的。
+
+one deceased
+
+這裡的 one 是代名詞，指「某人」。
+
+deceased 是形容詞，意思是：
+
+    已故的
+    逝世的
+    死去的
+
+因此：
+
+one deceased = a person who has died
+
+也就是「一位已故人士」。
+
+deceased 的相關用法：
+表達方式	中文意思
+the deceased	死者、已故者
+a deceased person	一位已故人士
+the deceased's family	亡者的家屬
+the deceased gentleman	已故的那位先生
+
+deceased 是比較正式、委婉的表達方式。
+
+與其他類似詞彙比較：
+
+    dead：死去的，直接、一般用語。
+    deceased：已故的，較正式、委婉。
+    late：已故的，常放在人名前面，表示對逝者的尊重。
+
+例如：
+
+My late grandfather was a respected teacher.
+
+我已故的祖父曾是一位受人尊敬的教師。
+5. 將整個定義串聯起來
+
+原文：
+
+    a commendatory oration or writing especially in honor of one deceased
+
+逐字組合：
+
+    a：一篇、一種
+    commendatory：讚揚性的
+    oration：演說
+    or：或
+    writing：文字作品
+    especially：尤其
+    in honor of：為了紀念、向……致敬
+    one deceased：一位已故人士
+
+完整中文翻譯：
+
+「一篇具有讚揚性質的演說或文章，尤其是為了紀念及頌揚某位已故人士而發表或撰寫的作品。」
+
+換成更自然的中文：
+
+「為已故人士所作的頌揚性演說或紀念文章，亦即追悼詞、悼詞。」
+三、第二組釋義：high praise
+
+原文：
+
+high praise
+
+這是 eulogy 的另一層意義。
+1. high
+
+high 在這裡不是指物理高度，而是指程度很高、層次很高。
+
+常見意思：
+
+    高的
+    高度的
+    崇高的
+    程度很高的
+    高度重視的
+
+例如：
+
+    high quality：高品質
+    high standards：高標準
+    high expectations：高度期望
+    high regard：高度敬重
+    high esteem：崇高敬意
+
+2. praise
+
+praise 可以當作名詞，也可以當作動詞。
+
+praise
+
+名詞 Noun- 稱讚
+
+    讚美
+    讚揚
+    褒獎
+
+例句：
+
+She received high praise for her outstanding performance.
+
+她因為傑出的表現而獲得高度讚揚。
+
+動詞 Verb- 稱讚
+
+    讚美
+    表揚
+    讚頌
+
+例句：
+
+The teacher praised the student for his honesty.
+
+老師稱讚這位學生的誠實。
+3. high praise 的語意
+
+high praise = great admiration and approval expressed toward someone or something
+
+也就是：
+
+「高度的讚揚、極高的評價、由衷的稱頌。」
+
+例如：
+
+    The novel received high praise from literary critics.
+
+這部小說獲得文學評論家的高度讚賞。
+
+    His colleagues spoke of him in terms of high praise.
+
+他的同事們對他給予極高的評價。
+
+    Her dedication deserves the highest praise.
+
+她的奉獻精神值得最高程度的讚揚。
+四、Eulogy 與 Praise、Tribute、Elegy 的區別
+
+這幾個單字都與讚美、紀念或悼念有關，但不能完全互換。
+
+Our Services | Bailey Family Funeral Homes
+
+    Eulogy
+
+悼詞、頌詞。
+
+尤其是為已故人士所作的讚揚性演說或文章，也可以泛指高度讚揚。
+
+MRSC - What Employee Recognition Programs Need to Succeed in Local Government
+
+    Praise
+
+稱讚、讚美。
+
+最一般的讚揚用語，可以用於生者、已故者、事物及行為。
+
+Tributes Grow To Music Icon George Michael
+
+    Tribute
+
+致敬、頌揚、紀念。
+
+著重表達敬意、感謝或紀念，不一定與死亡有關。
+
+Poems for Funeral Program: Touching Tributes to Cherish - DisciplePress - Memorial & Funeral Printing
+
+    Elegy
+
+哀歌、輓詩、哀悼詩。
+
+著重對逝者或失去的人事物表達哀傷與懷念，通常具有文學或詩歌色彩。
+
+特別注意：
+
+    Eulogy：著重讚揚逝者的品格、成就與貢獻。
+    Elegy：著重哀悼、悲傷與失落。
+    Tribute：著重敬意與紀念。
+    Praise：一般性的稱讚。
+
+五、Eulogy 的字源（Etymology）
+
+這個字非常值得從字源學習。
+
+Eulogy 源自古希臘語：
+
+    eu（εὖ）：good，好的、良好的。
+    logos（λόγος）：word、speech，言語、話語、論述。
+
+兩者組合的概念就是：
+
+good words = words of praise
+
+也就是「說好話、給予讚美」。
+
+同源或相關的英文單字：
+單字	中文意思
+eulogy	頌詞、悼詞
+eulogize	稱頌、讚揚
+eulogistic	頌揚的、讚美的
+eulogist	頌揚者、撰寫頌詞的人
+euology	非標準拼法，正確拼法為 eulogy
+
+另外，希臘語 eu（好的）也出現在其他英文單字中：
+
+    euphemism：委婉語。
+    euphoria：極度愉悅、欣快感。
+    euphonious：音調優美的、悅耳的。
+
+六、重要衍生字與相關搭配
+單字或片語	詞性	中文意思
+eulogy	n.	頌詞、悼詞
+eulogize	v.	頌揚、稱頌
+eulogistic	adj.	頌揚的、讚美的
+commend	v.	稱讚、推薦
+commendation	n.	表揚、嘉獎
+commendable	adj.	值得稱讚的
+laud	v.	讚揚、頌揚
+laudable	adj.	值得稱讚的
+laudation	n.	讚揚、頌詞
+extol	v.	極力讚揚、推崇
+accolade	n.	榮譽、嘉獎、讚譽
+encomium	n.	頌詞、讚辭
+panegyric	n.	頌揚演說、頌詞
+
+其中有三個較高階的同義詞值得特別記憶：
+
+    Encomium：正式而熱烈的讚美詞或頌詞。
+    Panegyric：公開發表的高度讚揚演說或文章，語氣通常十分隆重。
+    Laudation：讚揚、頌揚，較正式的用語。
+
+七、Eulogy 的實際英文例句
+
+以下從日常、正式及文學性語境來理解。
+
+例句 1：葬禮上的悼詞
+
+    He delivered a touching eulogy at his father's funeral.
+
+他在父親的葬禮上發表了一篇感人的悼詞。
+
+    deliver a eulogy：發表悼詞
+    touching：感人的
+    funeral：葬禮
+
+例句 2：讚揚已故偉人
+
+    The book is a eulogy to the life and achievements of the great leader.
+
+這本書是對這位偉大領袖一生及其成就的頌揚。
+
+    achievements：成就
+    a eulogy to：對……的頌揚
+
+例句 3：對生者的高度讚揚
+
+    The professor's speech was a eulogy to human courage and perseverance.
+
+這位教授的演說是對人類勇氣與毅力的高度頌揚。
+
+這個例句說明 eulogy 不一定只用於死者，也可以用來形容對抽象價值或事物的高度讚美。
+
+例句 4：極高的評價
+
+    The reviews were a eulogy to the director's artistic vision.
+
+這些評論對導演的藝術眼光給予了極高的讚揚。
+八、深入理解：Eulogy 與 High Praise 的關係
+
+為什麼 eulogy 既可以解釋為「追悼詞」，又可以解釋為「高度讚揚」？
+
+其實，這兩個意思在語意上有共同的核心：
+
+Eulogy 的本質是以高度肯定、讚美及敬意的方式描述某人或某事。
+
+當這種讚揚用在已故人士身上，就形成了「悼詞、頌詞」。
+
+當這種讚揚用在一般人物、事物、思想或成就上，就可以理解為「高度讚揚」。
+
+可以用以下方式記憶：
+EULOGY
+Words of Praise
+
+以言語或文字表達高度讚揚
+
+特定對象：已故者
+悼詞
+
+A speech or writing in honor of the deceased.
+
+一般讚揚
+頌揚
+
+High praise or admiration.
+九、學習測驗：檢驗是否真正理解
+
+Eulogy Vocabulary Quiz
+
+    Which word refers especially to a speech praising someone who has died?
+
+Elegy
+
+Eulogy
+
+Lecture
+
+Sermon
+
+    What does commendatory mean?
+
+Critical
+
+Mourning
+
+Expressing praise
+
+Informal
+
+    What does the deceased mean?
+
+The respected
+
+The dead person
+
+The speaker
+
+The elderly
+
+    Which word emphasizes sorrow and mourning in poetry?
+
+Tribute
+
+Praise
+
+Eulogy
+
+Elegy
+
+    What is the closest meaning of high praise?
+
+Strong criticism
+
+Great admiration
+
+Deep sadness
+
+Formal announcement
+
+最後的記憶重點：
+
+請牢記這個核心概念：
+
+    Eulogy = a speech or piece of writing expressing great praise.
+    特別用於已故者時，就是「悼詞、追悼詞、頌詞」。
+    泛指高度讚揚時，就是「頌揚、極高的評價」。
+    Eulogize (v.) 是它的動詞形式，意思是「稱頌、讚揚」。
+
+如果要用一句最精簡的英文來掌握這個字：
+
+A eulogy is an expression of high praise, especially for someone who has passed away.
+
+「Eulogy 是一種高度讚揚的表達方式，尤其是用來頌揚已故人士。」
+Eulogy: An Expression of Praise, Admiration, and Remembrance
+Introduction
+
+The English word eulogy is a noun that refers to an expression of great praise, admiration, and respect toward a person or something worthy of recognition. According to its traditional dictionary definition, a eulogy is “a commendatory oration or writing especially in honor of one deceased.” In other words, it is a speech or written composition that praises and commemorates someone, particularly a person who has passed away. In a broader sense, however, the word can also mean high praise, referring to an enthusiastic expression of admiration or approval toward someone's character, achievements, contributions, or qualities.
+
+The two definitions are closely related because they share the fundamental idea of expressing admiration and appreciation through words. When such praise is directed toward a deceased person, it generally takes the form of a funeral speech or memorial tribute. When used more broadly, it may describe an exceptionally favorable evaluation of a person, an achievement, an idea, or even a work of art. Therefore, understanding the meaning of eulogy requires examining not only its dictionary definitions but also its etymology, grammatical structure, related vocabulary, semantic distinctions, and practical applications.
+I. The Meaning and Grammatical Function of Eulogy
+
+The word eulogy is a formal noun, pronounced /ˈjuː.lə.dʒi/. Its principal meanings can be divided into three closely connected categories.
+
+First, it refers to a speech or piece of writing that expresses admiration and praise for someone, especially someone who has died. Such a speech is commonly delivered at a funeral, memorial service, or commemorative ceremony. Its purpose is to honor the deceased by recalling the person's virtues, accomplishments, personality, and contributions to family, society, or humanity.
+
+Second, eulogy can refer to a written tribute that celebrates the life and achievements of an individual. Such writing may appear in newspapers, biographies, memorial publications, or other commemorative works. It does not necessarily have to be delivered orally.
+
+Third, in a broader figurative sense, eulogy may denote an expression of exceptionally high praise or admiration. In this sense, the word can be applied not only to individuals but also to abstract qualities, ideals, achievements, and artistic accomplishments.
+
+For example, the sentence “The professor's speech was a eulogy to human courage and perseverance” uses the word figuratively to express profound admiration for two important human qualities.
+
+Thus, although eulogy is traditionally associated with death and remembrance, its essential meaning extends beyond funeral ceremonies. It represents the act of recognizing and celebrating excellence through language.
+II. A Detailed Examination of the First Dictionary Definition
+
+The traditional definition of eulogy is:
+
+“A commendatory oration or writing especially in honor of one deceased.”
+
+Each component contributes an important element to the overall meaning.
+1. Commendatory
+
+The adjective commendatory means expressing praise, approval, or admiration. It is derived from the verb commend, which means to praise, recommend, or express approval of someone or something.
+
+Several related words belong to the same word family:
+
+    Commend (verb): to praise, recommend, or express approval.
+    Commendation (noun): an expression of praise, approval, or formal recognition.
+    Commendatory (adjective): expressing or containing praise.
+    Commendable (adjective): deserving praise or approval.
+
+Although commendatory and commendable are related, they are not interchangeable. The former describes something that expresses praise, whereas the latter describes something that deserves praise.
+
+For instance, “She wrote a commendatory article about the scientist” means that she wrote an article expressing admiration for the scientist. By contrast, “His courage is commendable” means that his courage deserves recognition and praise.
+
+This distinction helps clarify why the adjective commendatory is particularly appropriate in the definition of eulogy: a eulogy is fundamentally an expression of commendation.
+2. Oration
+
+The noun oration refers to a formal, carefully composed, and often eloquent public speech. Compared with the more general word speech, oration usually carries a stronger sense of formality, solemnity, and rhetorical expression.
+
+Several English words are associated with public speaking, although their meanings and contexts differ:
+
+    Speech: a general term for an act of speaking before an audience.
+    Address: a formal speech delivered to a particular audience.
+    Oration: a formal and often elaborate speech characterized by rhetorical style.
+    Lecture: a speech primarily intended to explain or teach a subject.
+    Sermon: a religious discourse, usually delivered by a member of the clergy.
+
+For example, the sentence “The president delivered a moving oration at the memorial service” describes a solemn and emotionally powerful speech given in memory of someone or something.
+
+The expression deliver an oration means to give or present a formal speech, while moving means emotionally touching. A memorial service is a ceremony held to honor and remember someone who has died.
+
+The inclusion of oration in the definition emphasizes that a eulogy is often a formal and carefully prepared speech rather than an ordinary conversation.
+3. Or Writing
+
+The word or is a coordinating conjunction indicating an alternative, while writing refers to a written composition, document, or literary work.
+
+The expression oration or writing therefore indicates that a eulogy may take either an oral or a written form.
+
+For example, it may be:
+
+    A speech delivered at a funeral.
+    A commemorative article published in a newspaper.
+    A written tribute celebrating the life of a distinguished individual.
+    A memorial composition describing the achievements and personal qualities of someone who has passed away.
+
+This distinction is significant because the concept of a eulogy is not restricted to public speaking. A written work can also serve as an expression of admiration and remembrance.
+4. Especially in Honor of One Deceased
+
+This phrase identifies the traditional and most characteristic context in which a eulogy is used.
+
+The adverb especially means particularly or more specifically. It indicates that although the definition may cover several situations, one situation is especially important.
+
+The expression in honor of means in recognition, admiration, or commemoration of someone or something. It conveys respect and appreciation.
+
+For example:
+
+“A ceremony was held in honor of the fallen soldiers.”
+
+This means that a ceremony was organized to commemorate and pay tribute to soldiers who died in battle.
+
+Similarly:
+
+“The scholarship was established in honor of her father.”
+
+This indicates that the scholarship was created to commemorate and recognize her father's life or contributions.
+
+The expression one deceased deserves particular attention. Here, one is an indefinite pronoun referring to a person, while deceased is an adjective meaning dead or having passed away. Consequently, one deceased means a person who has died.
+
+The word deceased is generally more formal and euphemistic than dead. It is frequently used in legal, official, and ceremonial contexts.
+
+Related expressions include:
+
+    The deceased: the person or persons who have died.
+    A deceased person: someone who is no longer alive.
+    The deceased's family: the family of the person who has died.
+    The late grandfather: a respectful expression referring to one's grandfather who has passed away.
+
+Although dead, deceased, and late share a similar basic meaning, their usage differs. Dead is direct and relatively neutral, deceased is more formal and tactful, and late is commonly used before a person's title or relationship to express respectful reference to someone who has died.
+
+For example, “My late grandfather was a respected teacher” means that the speaker's grandfather, who is now deceased, was a respected teacher.
+
+Taken together, the entire definition describes a formal speech or written composition expressing admiration and respect, particularly one created to commemorate someone who has passed away.
+III. The Second Definition: High Praise
+
+The second definition of eulogy is high praise. This expression provides a broader understanding of the word by emphasizing the degree of admiration involved rather than the particular occasion on which the praise is expressed.
+1. The Meaning of High
+
+The adjective high does not refer to physical height in this context. Instead, it indicates an elevated degree, level, or standard of something.
+
+It frequently appears in expressions describing excellence, importance, or intensity, such as:
+
+    High quality: superior quality.
+    High standards: demanding or excellent standards.
+    High expectations: strong expectations.
+    High regard: considerable respect.
+    High esteem: profound admiration and respect.
+
+Therefore, when high modifies praise, it intensifies the meaning of praise and suggests an especially favorable judgment.
+2. The Meaning of Praise
+
+The word praise can function as both a noun and a verb.
+
+As a noun, it means an expression of admiration, approval, or appreciation. For example:
+
+“She received high praise for her outstanding performance.”
+
+This means that she was greatly admired and recognized for performing exceptionally well.
+
+As a verb, praise means to express admiration or approval of someone or something.
+
+For example:
+
+“The teacher praised the student for his honesty.”
+
+This means that the teacher expressed approval and admiration for the student's honesty.
+
+The word praise is therefore broader than eulogy. It can be applied to living people, deceased individuals, achievements, behavior, artistic works, and abstract qualities.
+3. The Meaning of High Praise as a Whole
+
+The expression high praise means an exceptionally favorable evaluation or a strong expression of admiration and approval.
+
+For example:
+
+“The novel received high praise from literary critics.”
+
+This indicates that literary critics evaluated the novel very favorably.
+
+“His colleagues spoke of him in terms of high praise.”
+
+This means that his colleagues expressed considerable admiration and respect for him.
+
+“Her dedication deserves the highest praise.”
+
+This sentence emphasizes that her commitment is worthy of the greatest possible recognition and admiration.
+
+Accordingly, the second definition reveals the central semantic element of eulogy: the expression of profound admiration and appreciation.
+IV. Distinguishing Eulogy from Praise, Tribute, and Elegy
+
+Although eulogy, praise, tribute, and elegy are associated with admiration, remembrance, or mourning, they have distinct meanings and cannot always be used interchangeably.
+1. Eulogy
+
+A eulogy is a speech or written composition expressing admiration and praise, especially for someone who has died. It typically emphasizes the person's virtues, achievements, character, and contributions.
+
+Its defining characteristic is the combination of praise and commemoration.
+2. Praise
+
+Praise is the most general term among the four. It refers to expressing approval, admiration, or appreciation.
+
+It can be used in almost any context, whether one is praising a living person, recognizing an achievement, appreciating a work of art, or commending someone's behavior.
+
+Unlike a eulogy, praise does not necessarily involve death, remembrance, or a formal ceremony.
+3. Tribute
+
+A tribute is an expression, action, or work intended to demonstrate respect, admiration, gratitude, or recognition.
+
+A tribute may be dedicated to a living person, a deceased individual, an influential organization, or an important historical event.
+
+For example, a concert may be organized as a tribute to a famous musician. Similarly, a book may be written as a tribute to a teacher whose influence has inspired generations of students.
+
+Thus, the essential feature of a tribute is the expression of respect and recognition, rather than necessarily the delivery of a funeral speech.
+4. Elegy
+
+An elegy is a poem or literary composition expressing sorrow, grief, and lamentation, particularly over someone's death or the loss of something deeply valued.
+
+Unlike a eulogy, which primarily emphasizes admiration and praise, an elegy focuses more strongly on sadness, loss, and remembrance.
+
+Although an elegy may contain expressions of admiration, its central emotional purpose is generally to mourn and reflect upon loss.
+
+The distinctions can be summarized as follows:
+
+    Eulogy: emphasizes praise and admiration, particularly for the deceased.
+    Praise: expresses approval or admiration in a general sense.
+    Tribute: demonstrates respect, gratitude, or recognition.
+    Elegy: expresses grief, sorrow, and remembrance.
+
+Understanding these distinctions makes it easier to select the appropriate word according to the intended meaning and context.
+V. The Etymology of Eulogy
+
+The word eulogy has its origins in ancient Greek. It is derived from two Greek elements: eu (εὖ), meaning good or well, and logos (λόγος), meaning word, speech, or discourse.
+
+The combination conveys the idea of speaking well of someone or expressing favorable words about a person or subject.
+
+Its underlying concept can therefore be summarized as:
+
+Good words = Words of praise.
+
+This etymological background explains why the modern English word refers both to a formal commemorative speech and to an expression of high praise.
+
+Several related English words illustrate the influence of Greek linguistic elements.
+
+    Eulogize: to praise or speak highly of someone or something.
+    Eulogistic: expressing praise or admiration.
+    Eulogist: a person who delivers or writes a eulogy.
+    Euphemism: a mild or indirect expression used in place of one that may be unpleasant or offensive.
+    Euphoria: an intense feeling of happiness, excitement, or well-being.
+    Euphonious: pleasant or harmonious in sound.
+
+The element eu- is associated with the idea of goodness or well-being, although the complete meanings of these words depend on their individual historical development.
+
+The etymology of eulogy is particularly meaningful because it reflects the fundamental purpose of the word: to use language to recognize and celebrate the goodness, value, and significance of someone or something.
+VI. Derivatives and Related Vocabulary
+
+Studying words related to eulogy helps develop a broader understanding of English vocabulary concerning praise, admiration, and recognition.
+
+The most important derivatives and related expressions include:
+
+    Eulogy (noun): a speech or written composition expressing praise, especially for a deceased person.
+    Eulogize (verb): to praise, commemorate, or speak highly of someone.
+    Eulogistic (adjective): characterized by praise or admiration.
+    Commend (verb): to praise, approve of, or recommend.
+    Commendation (noun): an expression of praise or formal recognition.
+    Commendable (adjective): deserving praise or approval.
+    Laud (verb): to praise or publicly celebrate someone or something.
+    Laudable (adjective): deserving praise because of its admirable qualities.
+    Laudation (noun): an expression or act of praise.
+    Extol (verb): to praise enthusiastically or highly.
+    Accolade (noun): an award, honor, or expression of recognition.
+    Encomium (noun): a formal and enthusiastic expression of praise.
+    Panegyric (noun): a formal public speech or written composition offering elaborate praise.
+
+Among these expressions, encomium, panegyric, and laudation are particularly interesting because they belong to a more formal or literary register.
+
+An encomium is an elaborate expression of admiration, usually emphasizing someone's outstanding qualities or accomplishments.
+
+A panegyric is a formal and often elaborate speech or composition that publicly praises an individual, institution, or achievement.
+
+A laudation refers to an expression of praise or commendation, particularly in formal contexts.
+
+These words demonstrate that English contains a rich vocabulary for expressing different degrees and forms of admiration.
+VII. Practical Applications and Illustrative Sentences
+
+The following examples demonstrate how eulogy can be used in different contexts.
+
+1. A Funeral Speech
+
+“He delivered a touching eulogy at his father's funeral.”
+
+This sentence describes a person giving an emotionally moving speech in memory of his father.
+
+The expression deliver a eulogy means to present a commemorative speech. The adjective touching means emotionally moving, while funeral refers to the ceremony held after someone's death.
+
+2. A Written Tribute to a Great Individual
+
+“The book is a eulogy to the life and achievements of the great leader.”
+
+Here, eulogy refers to a written work that celebrates the life and accomplishments of an influential person.
+
+The expression a eulogy to indicates a work devoted to praising or commemorating someone or something.
+
+3. Praise for Human Qualities
+
+“The professor's speech was a eulogy to human courage and perseverance.”
+
+In this sentence, eulogy is used figuratively. Rather than commemorating a deceased person, the speech celebrates the admirable qualities of courage and perseverance.
+
+Courage means the ability to face danger, difficulty, or fear, while perseverance refers to continued effort and determination despite obstacles.
+
+4. An Expression of Artistic Appreciation
+
+“The reviews were a eulogy to the director's artistic vision.”
+
+This sentence indicates that the reviews expressed exceptionally high admiration for the director's artistic imagination, creativity, and approach to filmmaking.
+
+It demonstrates the broader use of eulogy as an expression of profound praise.
+
+These examples show that the word can function in both literal and figurative contexts, although its association with commemorating deceased individuals remains its most familiar usage.
+VIII. The Relationship Between Eulogy and High Praise
+
+An important question arises from the two dictionary definitions: Why can eulogy refer both to a commemorative speech for someone who has died and to high praise in general?
+
+The answer lies in the shared semantic foundation of these meanings.
+
+At its core, a eulogy is an expression of admiration, appreciation, and respect. A person delivering a eulogy generally seeks to highlight the positive qualities, meaningful experiences, accomplishments, and lasting contributions of the individual being remembered.
+
+When this expression of admiration is directed toward someone who has died, it becomes a commemorative speech or written tribute. It serves not only to remember the deceased but also to recognize the significance of that person's life.
+
+However, the same concept can be extended to living individuals, abstract ideals, artistic achievements, and other subjects worthy of admiration.
+
+For example, a speech celebrating human freedom, a literary work praising scientific progress, or an essay honoring extraordinary courage may all be described figuratively as a eulogy to the values or achievements being celebrated.
+
+Consequently, the relationship between the two definitions can be understood through one central idea:
+
+A eulogy is fundamentally an expression of high praise, which is especially associated with honoring and remembering someone who has passed away.
+
+This interpretation unites the traditional commemorative meaning with the broader meaning of enthusiastic admiration.
+Conclusion
+
+In conclusion, eulogy is a meaningful and expressive English noun that encompasses the ideas of praise, admiration, respect, and remembrance. Its traditional definition, “a commendatory oration or writing especially in honor of one deceased,” emphasizes its association with funeral speeches and commemorative writings. Its broader definition, high praise, highlights the underlying idea of expressing profound admiration and approval.
+
+A thorough understanding of the word involves recognizing the meanings of its constituent expressions, including commendatory, oration, writing, in honor of, and deceased. It also requires distinguishing eulogy from related terms such as praise, tribute, and elegy, each of which conveys a different aspect of admiration, commemoration, or mourning.
+
+Furthermore, its Greek origins reveal the fundamental idea of speaking well of someone or something. Its derivatives, including eulogize and eulogistic, extend this meaning into different grammatical forms and contexts.
+
+Ultimately, a eulogy is more than simply a collection of complimentary words. It is an expression of recognition that seeks to preserve the memory, celebrate the virtues, and acknowledge the contributions of someone or something considered worthy of admiration. Whether delivered at a funeral, written in a memorial publication, or used figuratively to celebrate human excellence, a eulogy gives language the power to honor what is meaningful and worthy of praise.
+
+In its simplest and most comprehensive sense, a eulogy is an expression of high praise and admiration, especially one intended to honor and commemorate someone who has passed away.
+寫作與學習上的補充建議
+
+這篇 essay 採用的是正式的 explanatory essay（說明文）寫作方式，具有以下特色：
+
+    Introduction：先提出 eulogy 的定義，再說明兩種釋義之間的關係。
+    Body paragraphs：依序探討文法、字義、詞源、相關字彙及實際用法。
+    Semantic comparison：比較近義詞，避免只記中文翻譯而忽略語意差異。
+    Conclusion：將字源、字義與文化意涵統整成完整觀點。
+
+特別提醒一個英文寫作上的細節：在現代英文中，eulogy 最典型的意思仍然是「對已故人士的頌揚性悼詞」。若要表達一般性的「高度讚揚」，通常使用 high praise, commendation, admiration 或 acclaim 會更加自然。將 eulogy 用於生者、抽象價值或藝術成就時，通常帶有比較文學性或修辭性的意味。
+
+這樣理解，便能同時掌握字典定義與實際英文使用時的語感差異。
