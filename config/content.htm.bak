@@ -4,6 +4,22 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>recipes: <a href="https://cycu.org/recipes">https://cycu.org/recipes</a> (食譜)</p>
@@ -15,7 +31,22 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h2>大學</h2>
-<p>這篇 <strong>Jason Potts〈<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7453440">The University after AI</a>〉（2026/9/9，Version 0.1）</strong> 的核心論點可以濃縮成一句話：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p><strong>Jason Potts〈<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7453440">The University after AI</a>〉（2026/9/9，Version 0.1）</strong> 的核心論點可以濃縮成一句話：</p>
 <blockquote>
 <p><strong>AI 不只是讓大學「教學更有效率」，而是在動搖大學真正販售的核心產品——「可信的認證（warrant）」。因此，大學若要在 AI 時代存活，必須從「提供教育」轉向「驗證能力、組織高價值人際網絡、培養適應與探索能力」。</strong></p>
 </blockquote>
@@ -5933,7 +5964,643 @@ Age 22
 <p><strong>這個人過去十幾年究竟做過什麼、能做到什麼程度，以及他遇到從未見過的問題時，是如何思考與解決的。</strong></p>
 </blockquote>
 <p>而這其實正是前面整個「AI 原生教育體系」最終要解決的問題：<strong>AI 讓知識本身變得越來越容易取得，因此教育的核心價值會逐漸從「證明你記得多少」轉移到「證明你能創造、判斷、驗證與承擔什麼」。</strong></p>
+<h2>Diatribe</h2>
+
+
+
+
+
+
+<p><a href="https://www.merriam-webster.com/dictionary/diatribe">diatribe</a></p>
+<ol>
+<li>a bitter and abusive speech or piece of writing</li>
+<li>ironic or satirical criticism</li>
+<li>archaic : a prolonged discourse</li>
+</ol>
+<p>a bitter and abusive speech or piece of writing</p>
+<p>意思是：一篇充滿怨恨、惡意辱罵的言論或文章。</p>
+<h4>一、逐單字翻譯與解釋</h4>
+<table>
+<thead>
+<tr>
+<th>單字</th>
+<th>詞性</th>
+<th>中文翻譯與解釋</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a</td>
+<td>冠詞</td>
+<td>一個、一篇。用於單數可數名詞前。</td>
+</tr>
+<tr>
+<td>bitter</td>
+<td>形容詞</td>
+<td>苦澀的；憤恨的、充滿怨恨的。此處指言詞帶有強烈的敵意與不滿。</td>
+</tr>
+<tr>
+<td>and</td>
+<td>連接詞</td>
+<td>和、以及。連接兩個形容詞。</td>
+</tr>
+<tr>
+<td>abusive</td>
+<td>形容詞</td>
+<td>辱罵的、惡言相向的、言語攻擊性的。</td>
+</tr>
+<tr>
+<td>speech</td>
+<td>名詞</td>
+<td>演講、講話、言論。此處指口頭發表的言論。</td>
+</tr>
+<tr>
+<td>or</td>
+<td>連接詞</td>
+<td>或者。表示兩種可能性。</td>
+</tr>
+<tr>
+<td>piece</td>
+<td>名詞</td>
+<td>一件、一篇、一則。此處表示一篇作品。</td>
+</tr>
+<tr>
+<td>of</td>
+<td>介系詞</td>
+<td>……的。用來連接 piece 和 writing。</td>
+</tr>
+<tr>
+<td>writing</td>
+<td>名詞</td>
+<td>寫作、文字、文章。此處指書面作品或文章。</td>
+</tr>
+</tbody>
+</table>
+<h4>二、重要片語解釋</h4>
+<h4>1. bitter and abusive</h4>
+<ul>
+<li>bitter：憤恨的、充滿怨氣的。</li>
+<li>abusive：辱罵性的、惡意攻擊人的。</li>
+</ul>
+<p>兩個形容詞合在一起，表示言論不但充滿怨恨，而且具有侮辱、攻擊他人的性質。</p>
+<h4>2. a speech</h4>
+<p>一篇演說、一段講話或一番言論。</p>
+<h4>3. a piece of writing</h4>
+<p>一篇文章、一份書面作品。</p>
+<p>這裡的 piece of + 名詞 是常見用法：</p>
+<ul>
+<li>a piece of advice：一項建議</li>
+<li>a piece of information：一則資訊</li>
+<li>a piece of writing：一篇文章</li>
+<li>a piece of news：一則新聞</li>
+</ul>
+<h4>三、逐句翻譯與文法解釋</h4>
+<p>原文：</p>
+<p>a bitter and abusive speech or piece of writing</p>
+<p>這是一個名詞片語（Noun Phrase），不是完整句子，因為沒有主詞與動詞。</p>
+<p>文法結構如下：</p>
+<p>a</p>
+<p>冠詞</p>
+<p>bitter and abusive</p>
+<p>並列形容詞：修飾後面的名詞</p>
+<p>speech or piece of writing</p>
+<p>名詞部分：演說或文章</p>
+<p>整體翻譯：</p>
+<p>一篇充滿怨恨與辱罵性的演說或文章。</p>
+<p>更自然的中文可以翻譯成：</p>
+<ul>
+<li>一篇充滿惡意攻擊的文章。</li>
+<li>一番充滿怨恨與辱罵的言論。</li>
+<li>一篇尖酸刻薄、惡言相向的文字。</li>
+</ul>
+<h4>四、英文例句</h4>
+<p>The politician delivered a bitter and abusive speech.</p>
+<p>逐字解釋：</p>
+<ul>
+<li>The：這位／該</li>
+<li>politician：政治人物</li>
+<li>delivered：發表了、發表（deliver 的過去式）</li>
+<li>a：一篇、一場</li>
+<li>bitter：充滿怨恨的</li>
+<li>and：以及</li>
+<li>abusive：辱罵性的</li>
+<li>speech：演說</li>
+</ul>
+<p>整句翻譯：</p>
+<p>這位政治人物發表了一篇充滿怨恨與辱罵的演說。</p>
+<h4>五、這個片語可能對應的英文單字</h4>
+<p>diatribe（名詞）</p>
+<p>重要單字意思：長篇激烈的抨擊、猛烈的抨擊性言論、充滿憤怒與辱罵的演說或文章。</p>
+<p>因此，題目中的：</p>
+<p>a bitter and abusive speech or piece of writing</p>
+<p>很可能就是單字 diatribe 的英文解釋（英英釋義）。</p>
+<p>記憶技巧：</p>
+<ul>
+<li>bitter = 憤恨的</li>
+<li>abusive = 辱罵的</li>
+<li>diatribe = 憤恨且充滿辱罵的猛烈抨擊</li>
+</ul>
+<hr>
+<p>英文片語：</p>
+<p>ironic or satirical criticism</p>
+<p>意思是：諷刺性的批評，或帶有嘲諷意味的批判。</p>
+<h4>一、逐單字翻譯與解釋</h4>
+<table>
+<thead>
+<tr>
+<th>單字</th>
+<th>詞性</th>
+<th>中文翻譯與解釋</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ironic</td>
+<td>形容詞</td>
+<td>反諷的、諷刺的。用表面意思與實際意思形成反差的方式來表達批評。</td>
+</tr>
+<tr>
+<td>or</td>
+<td>連接詞</td>
+<td>或者、或。表示兩種不同的可能性。</td>
+</tr>
+<tr>
+<td>satirical</td>
+<td>形容詞</td>
+<td>諷刺的、嘲諷的。透過幽默、挖苦或誇張來揭露缺點。</td>
+</tr>
+<tr>
+<td>criticism</td>
+<td>名詞</td>
+<td>批評、批判、評論。指出某人或某事的缺點。</td>
+</tr>
+</tbody>
+</table>
+<h4>二、重要單字深入解釋</h4>
+<h4>1. ironic（反諷的）</h4>
+<p>指說話者使用表面上與真正意思不同的話，來表達嘲諷或批評。</p>
+<p>例句：</p>
+<p>What a wonderful job you've done!</p>
+<p>字面意思：你做得真棒！</p>
+<p>實際上可能是在諷刺對方把事情搞砸了。</p>
+<h4>2. satirical（諷刺的、嘲諷的）</h4>
+<p>指透過幽默、挖苦、誇張等方式，批評社會、政治、人物或制度的缺點。</p>
+<p>例句：</p>
+<p>The novel is a satirical attack on modern society.</p>
+<p>這本小說是對現代社會的一種諷刺性抨擊。</p>
+<h4>3. criticism（批評、批判）</h4>
+<p>指出某人、某事或某種制度的缺點。</p>
+<p>例句：</p>
+<p>His criticism was fair.</p>
+<p>他的批評是公正的。</p>
+<h4>三、逐詞組翻譯</h4>
+<p>ironic or satirical criticism</p>
+<p>可以分成三個部分：</p>
+<ul>
+<li>ironic criticism：反諷式批評。</li>
+<li>or：或者。</li>
+<li>satirical criticism：諷刺性批判。</li>
+</ul>
+<p>整體翻譯：</p>
+<p>以反諷或嘲諷方式進行的批評。</p>
+<p>更自然的中文：</p>
+<ul>
+<li>帶有反諷意味的批評。</li>
+<li>以嘲諷方式表達的批判。</li>
+<li>諷刺性的評論。</li>
+</ul>
+<h4>四、英文文法結構</h4>
+<p>ironic</p>
+<p>形容詞：反諷的</p>
+<p>or</p>
+<p>連接詞：或者</p>
+<p>satirical</p>
+<p>形容詞：諷刺的</p>
+<p>criticism</p>
+<p>名詞：批評、批判（中心名詞）</p>
+<p>文法重點：</p>
+<p>ironic or satirical 是兩個由 or 連接的形容詞，共同修飾名詞 criticism。</p>
+<h4>五、可能對應的英文單字</h4>
+<p>重要單字 irony（名詞：反諷、諷刺）</p>
+<p>satire（名詞：諷刺、諷刺作品）</p>
+<p>sarcasm（名詞：挖苦、尖酸刻薄的嘲諷）</p>
+<p>特別注意三者的差異：</p>
+<table>
+<thead>
+<tr>
+<th>單字</th>
+<th>中文意思</th>
+<th>主要特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>irony</td>
+<td>反諷</td>
+<td>表面與實際意思存在反差</td>
+</tr>
+<tr>
+<td>satire</td>
+<td>諷刺</td>
+<td>藉由幽默或誇張批評缺點</td>
+</tr>
+<tr>
+<td>sarcasm</td>
+<td>挖苦</td>
+<td>帶有尖酸、嘲笑或傷人的語氣</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p>英文片語：</p>
+<p>archaic: a prolonged discourse</p>
+<p>意思是：古代用法：一段冗長的演說或談話。</p>
+<p>這裡的 archaic 是字典中的標示，表示後面的解釋屬於「古舊用法」或「過時用法」。</p>
+<h4>一、逐單字翻譯與解釋</h4>
+<table>
+<thead>
+<tr>
+<th>單字</th>
+<th>詞性</th>
+<th>中文翻譯與解釋</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>archaic</td>
+<td>形容詞</td>
+<td>古老的、古代的、過時的。指現在已很少使用的語言或用法。</td>
+</tr>
+<tr>
+<td>a</td>
+<td>冠詞</td>
+<td>一個、一段。</td>
+</tr>
+<tr>
+<td>prolonged</td>
+<td>形容詞</td>
+<td>延長的、持續很久的、冗長的。來自動詞 prolong（延長）。</td>
+</tr>
+<tr>
+<td>discourse</td>
+<td>名詞</td>
+<td>談話、論述、演說、論說文。指較正式或有一定篇幅的談論。</td>
+</tr>
+</tbody>
+</table>
+<h4>二、重要單字深入解釋</h4>
+<h4>1. archaic（古老的、過時的）</h4>
+<p>指過去曾經使用，但現代已經很少使用的語言、字詞或表達方式。</p>
+<p>例句：</p>
+<p>This word is archaic.</p>
+<ul>
+<li>This：這個</li>
+<li>word：單字</li>
+<li>is：是</li>
+<li>archaic：古老的、過時的</li>
+</ul>
+<p>翻譯：這個單字已經過時了。</p>
+<h4>2. prolonged（冗長的、延長的）</h4>
+<p>由以下部分理解：</p>
+<ul>
+<li>prolong（動詞）：延長、拖長。</li>
+<li>prolonged（形容詞）：延長的、持續很久的。</li>
+</ul>
+<p>例句：</p>
+<p>The meeting was prolonged.</p>
+<p>這場會議持續了很長時間。</p>
+<h4>3. discourse（談話、論述）</h4>
+<p>指有一定內容或篇幅的談話、演說或書面論述。</p>
+<p>常見搭配：</p>
+<ul>
+<li>political discourse：政治論述</li>
+<li>public discourse：公共論述</li>
+<li>academic discourse：學術論述</li>
+<li>a lengthy discourse：冗長的論述</li>
+</ul>
+<h4>三、逐詞組翻譯</h4>
+<p>a prolonged discourse</p>
+<ul>
+<li>a：一段、一篇。</li>
+<li>prolonged：冗長的、持續很久的。</li>
+<li>discourse：談話、演說、論述。</li>
+</ul>
+<p>整體翻譯：</p>
+<p>一段冗長的談話或論述。</p>
+<p>也可以翻譯成：</p>
+<ul>
+<li>一篇長篇大論。</li>
+<li>一段持續很久的演說。</li>
+<li>一篇冗長的論說。</li>
+</ul>
+<h4>四、文法結構分析</h4>
+<p>a</p>
+<p>冠詞：一段</p>
+<p>prolonged</p>
+<p>形容詞：修飾後面的名詞</p>
+<p>discourse</p>
+<p>名詞：中心詞，談話或論述</p>
+<p>文法公式：</p>
+<p>冠詞 + 形容詞 + 名詞</p>
+<p>另外，archaic 並不是修飾 prolonged discourse 的形容詞，而是字典的用法標籤，表示這個釋義屬於古代或過時用法。</p>
+<h4>五、考試記憶重點</h4>
+<table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>archaic</td>
+<td>古老的、過時的</td>
+</tr>
+<tr>
+<td>prolonged</td>
+<td>冗長的、延長的</td>
+</tr>
+<tr>
+<td>discourse</td>
+<td>談話、論述</td>
+</tr>
+<tr>
+<td>a prolonged discourse</td>
+<td>一段冗長的談話</td>
+</tr>
+</tbody>
+</table>
+<p>特別記住：</p>
+<ul>
+<li>prolong = 延長（動詞）</li>
+<li>prolonged = 延長的、冗長的（形容詞）</li>
+<li>discourse = 談話、論述（名詞）</li>
+</ul>
+<p>這樣看到 a prolonged discourse，就能迅速理解為「一段冗長的論述」。</p>
+<hr>
+<h4>Introduction: Definition and General Meaning</h4>
+<p>The word <strong>diatribe</strong> is a noun. It generally refers to a bitter, angry, and abusive speech or piece of writing that strongly attacks or criticizes someone or something. It can also describe ironic or satirical criticism. In its archaic sense, it refers to a prolonged discourse.</p>
+<p>The word has three important definitions:</p>
+<ol>
+<li><strong>a bitter and abusive speech or piece of writing</strong></li>
+<li><strong>ironic or satirical criticism</strong></li>
+<li><strong>archaic: a prolonged discourse</strong></li>
+</ol>
+<p>These three definitions illustrate different aspects of the word. Its modern meaning emphasizes hostile criticism, angry language, and verbal attacks, while its historical meaning refers more generally to an extended discussion or discourse.</p>
+<hr>
+<h4>Part I. A Bitter and Abusive Speech or Piece of Writing</h4>
+<h4>1. General Explanation</h4>
+<p>The expression <strong>a bitter and abusive speech or piece of writing</strong> describes a speech or written work that expresses strong anger, resentment, hostility, or insulting criticism toward a person, group, or particular subject.</p>
+<p>The adjective <strong>bitter</strong> describes an extremely unpleasant feeling of anger, resentment, or disappointment. When used to describe someone's words, it suggests that the speaker expresses deep hostility or emotional dissatisfaction.</p>
+<p>The adjective <strong>abusive</strong> refers to language that is insulting, offensive, or deliberately hurtful. An abusive statement may attack another person's character, behavior, or reputation through harsh and disrespectful words.</p>
+<p>Therefore, when these two adjectives appear together in the expression <strong>bitter and abusive</strong>, they emphasize two related qualities: intense resentment and offensive verbal aggression.</p>
+<p>The expression can describe either a spoken statement or a written document because the noun <strong>speech</strong> refers to spoken communication, whereas <strong>piece of writing</strong> refers to a written work.</p>
+<h4>2. Vocabulary and Grammatical Explanation</h4>
+<p>The individual words in this expression have different grammatical functions.</p>
+<ul>
+<li><strong>a</strong> (article): An indefinite article used before a singular countable noun. It introduces one particular speech or piece of writing without identifying it specifically.</li>
+<li><strong>bitter</strong> (adjective): Describes strong resentment, hostility, anger, or emotional dissatisfaction. It can also mean having a sharp or unpleasant taste.</li>
+<li><strong>and</strong> (conjunction): Connects two words, phrases, or clauses. Here, it joins two adjectives that describe the same subject.</li>
+<li><strong>abusive</strong> (adjective): Describes language or behavior that is insulting, offensive, harmful, or verbally aggressive.</li>
+<li><strong>speech</strong> (noun): A spoken presentation, formal address, or expression of ideas and opinions.</li>
+<li><strong>or</strong> (conjunction): Introduces an alternative or another possibility.</li>
+<li><strong>piece</strong> (noun): An individual item, part, or work. When used with a noun such as writing, it refers to one particular written work.</li>
+<li><strong>of</strong> (preposition): Connects the noun <em>piece</em> with the noun <em>writing</em>, forming the expression <em>piece of writing</em>.</li>
+<li><strong>writing</strong> (noun): Written language, a written composition, or a literary work.</li>
+</ul>
+<h4>3. Important Expressions</h4>
+<h4>A. Bitter and Abusive</h4>
+<p>The combination <strong>bitter and abusive</strong> consists of two adjectives that describe the emotional tone and nature of a person's language.</p>
+<p><strong>Bitter</strong> emphasizes resentment, hostility, and emotional anger.</p>
+<p><strong>Abusive</strong> emphasizes insulting, offensive, and verbally aggressive language.</p>
+<p>Together, they describe language that is not only emotionally hostile but also deliberately insulting or attacking.</p>
+<h4>B. A Speech</h4>
+<p>The expression <strong>a speech</strong> refers to a spoken presentation in which someone communicates ideas, opinions, arguments, or feelings to an audience.</p>
+<p>For example, a political speech may express opinions about government policies, social problems, or political opponents.</p>
+<h4>C. A Piece of Writing</h4>
+<p>The expression <strong>a piece of writing</strong> refers to an individual written work, such as an article, essay, letter, or literary composition.</p>
+<p>The grammatical structure <strong>a piece of + noun</strong> is commonly used when referring to an individual item or amount of something.</p>
+<p>Consider the following expressions:</p>
+<ul>
+<li><strong>a piece of advice</strong>: A single suggestion or recommendation.</li>
+<li><strong>a piece of information</strong>: One item of knowledge or information.</li>
+<li><strong>a piece of writing</strong>: An individual written work or composition.</li>
+<li><strong>a piece of news</strong>: One item or report of information about recent events.</li>
+</ul>
+<p>Notice that <em>advice</em>, <em>information</em>, and <em>news</em> are generally uncountable nouns in English. Therefore, the expression <em>a piece of</em> allows us to refer to an individual unit of these things.</p>
+<h4>4. Grammatical Structure of the Original Expression</h4>
+<p>The complete expression is:</p>
+<p><strong>a bitter and abusive speech or piece of writing</strong></p>
+<p>This expression is a <strong>noun phrase</strong>, not a complete sentence, because it does not contain an independent subject and a finite verb.</p>
+<p>Its grammatical structure can be divided into three main parts:</p>
+<ul>
+<li><strong>a</strong>: The indefinite article.</li>
+<li><strong>bitter and abusive</strong>: Two coordinated adjectives describing the noun.</li>
+<li><strong>speech or piece of writing</strong>: The noun phrase expressing two alternative forms of communication.</li>
+</ul>
+<p>The adjectives <strong>bitter</strong> and <strong>abusive</strong> modify the noun <strong>speech</strong> and are understood to apply to the alternative expression <strong>piece of writing</strong> as well.</p>
+<p>The conjunction <strong>or</strong> connects the two alternative nouns or noun phrases.</p>
+<p>Consequently, the expression refers to either an angry and insulting spoken speech or an angry and insulting written work.</p>
+<h4>5. Natural Examples and Sentence Analysis</h4>
+<p>Consider the following sentence:</p>
+<p><strong>The politician delivered a bitter and abusive speech.</strong></p>
+<p>This sentence describes a politician who gave a speech containing hostile, insulting, and aggressive language.</p>
+<p>The individual words perform the following grammatical functions:</p>
+<ul>
+<li><strong>The</strong>: A definite article identifying a particular politician.</li>
+<li><strong>politician</strong>: A noun referring to a person involved in politics.</li>
+<li><strong>delivered</strong>: The past tense of the verb <em>deliver</em>, meaning to give or present a speech.</li>
+<li><strong>a</strong>: An indefinite article introducing the noun phrase.</li>
+<li><strong>bitter</strong>: An adjective describing the angry and resentful tone of the speech.</li>
+<li><strong>and</strong>: A conjunction connecting two adjectives.</li>
+<li><strong>abusive</strong>: An adjective describing the insulting nature of the speech.</li>
+<li><strong>speech</strong>: A noun referring to the spoken presentation.</li>
+</ul>
+<p>The sentence demonstrates how the adjectives <strong>bitter</strong> and <strong>abusive</strong> work together to describe the nature and emotional tone of a speech.</p>
+<h4>6. Vocabulary Recognition and Memory</h4>
+<p>The expression <strong>a bitter and abusive speech or piece of writing</strong> is an English definition of the noun <strong>diatribe</strong>.</p>
+<p>To remember the meaning of this word, it is helpful to associate its main components:</p>
+<ul>
+<li><strong>bitter</strong> emphasizes resentment and hostility.</li>
+<li><strong>abusive</strong> emphasizes insulting and offensive language.</li>
+<li><strong>diatribe</strong> refers to a forceful and hostile verbal or written attack.</li>
+</ul>
+<p>Thus, a <strong>diatribe</strong> is more than an ordinary disagreement or criticism. It usually involves strong negative emotions and harsh language directed against a particular person, subject, or institution.</p>
+<hr>
+<h4>Part II. Ironic or Satirical Criticism</h4>
+<h4>1. General Explanation</h4>
+<p>Another definition of <strong>diatribe</strong> is <strong>ironic or satirical criticism</strong>.</p>
+<p>This definition emphasizes the use of irony, satire, and critical expression to expose weaknesses, mistakes, hypocrisy, or undesirable behavior.</p>
+<p>Although irony and satire are related, they are not exactly the same.</p>
+<p><strong>Ironic</strong> describes an expression in which the intended meaning differs from the literal or apparent meaning. Speakers may use irony to communicate criticism indirectly, often by saying something that appears to be the opposite of what they actually mean.</p>
+<p><strong>Satirical</strong> describes a form of criticism that uses humor, exaggeration, ridicule, or irony to expose the weaknesses of individuals, social institutions, political systems, or society in general.</p>
+<p>The noun <strong>criticism</strong> refers to the act of expressing disapproval, identifying faults, or evaluating the weaknesses of someone or something.</p>
+<p>Therefore, <strong>ironic or satirical criticism</strong> refers to criticism expressed through irony or satire rather than through straightforward statements.</p>
+<h4>2. Vocabulary and Grammatical Explanation</h4>
+<ul>
+<li><strong>ironic</strong> (adjective): Characterized by irony; expressing a meaning that differs from the literal meaning, often to communicate criticism or ridicule.</li>
+<li><strong>or</strong> (conjunction): Connects two alternative possibilities.</li>
+<li><strong>satirical</strong> (adjective): Characterized by satire; using humor, exaggeration, irony, or ridicule to criticize human behavior or social problems.</li>
+<li><strong>criticism</strong> (noun): The act of expressing disapproval, pointing out faults, or evaluating the weaknesses of a person, idea, or situation.</li>
+</ul>
+<p>The grammatical structure is:</p>
+<p><strong>ironic or satirical criticism</strong></p>
+<p>Here, <strong>ironic</strong> and <strong>satirical</strong> are two adjectives connected by the conjunction <strong>or</strong>. Both adjectives modify the noun <strong>criticism</strong>.</p>
+<p>The noun <strong>criticism</strong> is the central noun of the entire expression.</p>
+<h4>3. A Deeper Explanation of Ironic</h4>
+<p>The adjective <strong>ironic</strong> is related to the noun <strong>irony</strong>.</p>
+<p>Irony occurs when there is a contrast between what is expected and what actually happens, or between what someone says and what they really mean.</p>
+<p>For example:</p>
+<p><strong>What a wonderful job you've done!</strong></p>
+<p>Literally, this sentence expresses admiration and praise. However, depending on the situation and the speaker's tone, it may actually communicate disappointment or criticism.</p>
+<p>Imagine that someone has made a serious mistake. Another person might say, <strong>What a wonderful job you've done!</strong> to express the opposite of the literal meaning.</p>
+<p>In this situation, the statement is ironic because the apparent praise is actually intended as criticism.</p>
+<p>Therefore, <strong>ironic</strong> does not simply mean humorous. It often involves a contrast between appearance and reality, or between literal meaning and intended meaning.</p>
+<h4>4. A Deeper Explanation of Satirical</h4>
+<p>The adjective <strong>satirical</strong> comes from the noun <strong>satire</strong>.</p>
+<p>Satire is a literary or rhetorical technique that uses humor, irony, exaggeration, or ridicule to criticize weaknesses in individuals, institutions, political systems, or society.</p>
+<p>Unlike direct criticism, satire often communicates its message indirectly through humorous or exaggerated situations.</p>
+<p>For example:</p>
+<p><strong>The novel is a satirical attack on modern society.</strong></p>
+<p>This sentence means that the novel uses satire to expose and criticize the weaknesses, contradictions, or problems of modern society.</p>
+<p>The expression <strong>satirical attack</strong> suggests that the criticism is presented through irony, humor, or ridicule rather than through a straightforward argument.</p>
+<p>Satire is frequently found in novels, plays, television programs, political cartoons, essays, and other forms of artistic or literary expression.</p>
+<h4>5. A Deeper Explanation of Criticism</h4>
+<p>The noun <strong>criticism</strong> refers to the process of identifying, discussing, or evaluating the strengths and weaknesses of someone or something.</p>
+<p>It does not necessarily have a negative meaning. Criticism can be constructive, objective, unfair, hostile, or destructive, depending on the context.</p>
+<p>For example:</p>
+<p><strong>His criticism was fair.</strong></p>
+<p>This sentence indicates that the person's comments or evaluation were reasonable and justified.</p>
+<p>The adjective <strong>fair</strong> suggests that the criticism was balanced, reasonable, and supported by appropriate judgment.</p>
+<p>Therefore, criticism should not automatically be understood as an insult or personal attack.</p>
+<h4>6. Important Vocabulary: Irony, Satire, and Sarcasm</h4>
+<p>Three related nouns are particularly important when studying the meaning of <strong>diatribe</strong>.</p>
+<h4>A. Irony</h4>
+<p><strong>Irony</strong> is a noun referring to a contrast between what is expected and what actually happens, or between what is said and what is intended.</p>
+<p>Its main characteristic is the difference between apparent meaning and actual meaning.</p>
+<h4>B. Satire</h4>
+<p><strong>Satire</strong> is a noun referring to the use of humor, irony, exaggeration, or ridicule to expose and criticize weaknesses in individuals, institutions, or society.</p>
+<p>Its main characteristic is social, political, or moral criticism through indirect and often humorous expression.</p>
+<h4>C. Sarcasm</h4>
+<p><strong>Sarcasm</strong> is a noun referring to the use of sharp, mocking, or cutting remarks, often intended to ridicule, embarrass, or hurt someone.</p>
+<p>Its main characteristic is a deliberately mocking or biting tone.</p>
+<p>The three concepts can be distinguished as follows:</p>
+<ul>
+<li><strong>irony</strong>: Emphasizes a contrast between apparent meaning and actual meaning.</li>
+<li><strong>satire</strong>: Uses humor, exaggeration, or ridicule to criticize weaknesses or social problems.</li>
+<li><strong>sarcasm</strong>: Uses sharp and mocking language to ridicule or criticize someone.</li>
+</ul>
+<p>Although these terms overlap in certain situations, they are not interchangeable.</p>
+<hr>
+<h4>Part III. Archaic: A Prolonged Discourse</h4>
+<h4>1. General Explanation</h4>
+<p>The third definition of <strong>diatribe</strong> is:</p>
+<p><strong>archaic: a prolonged discourse</strong></p>
+<p>The word <strong>archaic</strong> is a dictionary usage label. It indicates that the definition belongs to an older form of English or a historical usage that is now uncommon or outdated.</p>
+<p>In this historical sense, <strong>diatribe</strong> refers to a prolonged discourse, meaning an extended discussion, speech, or presentation of ideas.</p>
+<p>Unlike its more familiar modern meaning, this historical definition does not necessarily emphasize anger, hostility, or abusive language.</p>
+<p>The main emphasis is on the length and development of the discussion.</p>
+<p>The adjective <strong>prolonged</strong> describes something that continues for an extended period of time or lasts longer than usual.</p>
+<p>The noun <strong>discourse</strong> refers to a discussion, conversation, formal speech, or organized presentation of ideas.</p>
+<p>Consequently, <strong>a prolonged discourse</strong> refers to an extended discussion or lengthy presentation of ideas.</p>
+<h4>2. Vocabulary and Grammatical Explanation</h4>
+<ul>
+<li><strong>archaic</strong> (adjective and dictionary usage label): Describes a word, expression, or usage that belongs to an earlier historical period and is no longer commonly used in modern language.</li>
+<li><strong>a</strong> (indefinite article): Introduces a singular countable noun phrase.</li>
+<li><strong>prolonged</strong> (adjective): Continuing for a long time or lasting longer than expected. It comes from the verb <em>prolong</em>, meaning to extend or lengthen something.</li>
+<li><strong>discourse</strong> (noun): A formal discussion, extended speech, conversation, or organized written or spoken presentation of ideas.</li>
+</ul>
+<h4>3. A Deeper Explanation of Archaic</h4>
+<p>The adjective <strong>archaic</strong> describes words, expressions, grammatical structures, or linguistic usages that were common in earlier periods but are now rarely used in everyday modern English.</p>
+<p>For example:</p>
+<p><strong>This word is archaic.</strong></p>
+<p>The sentence indicates that the word belongs to an older stage of the language and is no longer commonly used in contemporary English.</p>
+<p>In dictionaries, the label <strong>archaic</strong> is important because it helps readers understand whether a definition represents a current meaning or an older historical meaning.</p>
+<p>It should not be confused with the word <strong>ancient</strong>, which generally describes something belonging to a very distant historical period.</p>
+<p>Although both words relate to the past, <strong>archaic</strong> is particularly useful when discussing outdated language and expressions.</p>
+<h4>4. A Deeper Explanation of Prolonged</h4>
+<p>The adjective <strong>prolonged</strong> comes from the verb <strong>prolong</strong>.</p>
+<p>The verb <strong>prolong</strong> means to make something last longer or to extend its duration.</p>
+<p>When the word becomes <strong>prolonged</strong>, it functions as an adjective describing something that continues for a long period.</p>
+<p>Consider the following distinction:</p>
+<ul>
+<li><strong>prolong</strong> (verb): To extend the duration of something.</li>
+<li><strong>prolonged</strong> (adjective): Continuing for an extended period of time.</li>
+</ul>
+<p>For example:</p>
+<p><strong>The meeting was prolonged.</strong></p>
+<p>This sentence means that the meeting lasted longer than expected or continued for an extended period.</p>
+<p>Other expressions include:</p>
+<ul>
+<li><strong>a prolonged discussion</strong>: A discussion that continues for a long time.</li>
+<li><strong>a prolonged illness</strong>: An illness that lasts for an extended period.</li>
+<li><strong>a prolonged period of silence</strong>: A period during which silence continues for a long time.</li>
+</ul>
+<h4>5. A Deeper Explanation of Discourse</h4>
+<p>The noun <strong>discourse</strong> refers to an extended discussion, conversation, speech, or organized presentation of ideas.</p>
+<p>It is frequently used in formal, academic, political, and social contexts.</p>
+<p>Unlike an ordinary brief conversation, discourse often suggests a more developed discussion involving related ideas, arguments, or explanations.</p>
+<p>Common expressions include:</p>
+<ul>
+<li><strong>political discourse</strong>: Discussion or communication concerning political issues, ideas, and policies.</li>
+<li><strong>public discourse</strong>: The exchange of ideas and opinions within society.</li>
+<li><strong>academic discourse</strong>: Formal communication and discussion within academic or scholarly contexts.</li>
+<li><strong>a lengthy discourse</strong>: A long and extended speech, discussion, or presentation of ideas.</li>
+</ul>
+<h4>6. Grammatical Structure of A Prolonged Discourse</h4>
+<p>The expression is:</p>
+<p><strong>a prolonged discourse</strong></p>
+<p>It follows the grammatical pattern:</p>
+<p><strong>Article + Adjective + Noun</strong></p>
+<p>The individual components have the following functions:</p>
+<ul>
+<li><strong>a</strong>: The indefinite article introducing the noun phrase.</li>
+<li><strong>prolonged</strong>: An adjective modifying and describing the noun.</li>
+<li><strong>discourse</strong>: The main noun and central element of the expression.</li>
+</ul>
+<p>The adjective <strong>prolonged</strong> provides information about the duration or length of the discourse.</p>
+<p>It is also important to recognize that <strong>archaic</strong> is not an adjective modifying the expression <strong>prolonged discourse</strong>. Instead, it is a dictionary label indicating that this particular definition represents an older or outdated usage of the word <strong>diatribe</strong>.</p>
+<h4>7. Vocabulary Formation and Memory</h4>
+<p>An important way to understand <strong>prolonged</strong> is to remember its relationship with the verb <strong>prolong</strong>.</p>
+<ul>
+<li><strong>prolong</strong>: To extend or lengthen something.</li>
+<li><strong>prolonged</strong>: Extended, lengthy, or continuing for a long time.</li>
+<li><strong>discourse</strong>: An extended discussion, speech, or presentation of ideas.</li>
+<li><strong>a prolonged discourse</strong>: An extended or lengthy discussion or speech.</li>
+</ul>
+<p>Thus, when encountering the expression <strong>a prolonged discourse</strong>, readers should recognize that it emphasizes the duration and length of a discussion rather than necessarily describing an angry or insulting statement.</p>
+<hr>
+<h4>Part IV. Overall Comparison and Final Understanding</h4>
+<p>The three definitions of <strong>diatribe</strong> emphasize different aspects of communication and criticism.</p>
+<p>The first definition, <strong>a bitter and abusive speech or piece of writing</strong>, emphasizes strong resentment, hostility, and insulting language. It describes an angry verbal or written attack.</p>
+<p>The second definition, <strong>ironic or satirical criticism</strong>, emphasizes criticism expressed through irony, humor, exaggeration, or ridicule. It focuses on the manner in which criticism is communicated.</p>
+<p>The third definition, <strong>archaic: a prolonged discourse</strong>, represents an older historical usage. It emphasizes an extended discussion or lengthy presentation of ideas rather than necessarily expressing hostility.</p>
+<p>To understand the word completely, it is useful to remember the following vocabulary relationships:</p>
+<ul>
+<li><strong>bitter</strong>: Expressing resentment, hostility, or deep anger.</li>
+<li><strong>abusive</strong>: Insulting, offensive, or verbally aggressive.</li>
+<li><strong>ironic</strong>: Expressing a meaning that contrasts with the literal or apparent meaning.</li>
+<li><strong>satirical</strong>: Using humor, exaggeration, or ridicule to criticize weaknesses.</li>
+<li><strong>criticism</strong>: The act of identifying, evaluating, or expressing disapproval of something.</li>
+<li><strong>archaic</strong>: Belonging to an older form of language or historical usage.</li>
+<li><strong>prolonged</strong>: Continuing for an extended period of time.</li>
+<li><strong>discourse</strong>: An extended discussion, speech, or presentation of ideas.</li>
+</ul>
+<p>In conclusion, <strong>diatribe</strong> is a word associated primarily with forceful criticism and hostile expression. Its meaning can involve an angry speech, an insulting piece of writing, or a form of ironic or satirical criticism. In its archaic usage, however, it can simply refer to a prolonged discourse.</p>
+<p>Understanding these definitions, together with their grammatical structures and vocabulary relationships, makes it easier to recognize the word in different literary, academic, and everyday contexts.</p>
+<h4>學習建議</h4>
+<p>這篇文章可以分成四個階段閱讀：</p>
+<ol>
+<li>Part I：掌握 bitter、abusive、speech、piece of writing 等核心字彙。</li>
+<li>Part II：理解 ironic、satirical、criticism、irony、satire、sarcasm 的差異。</li>
+<li>Part III：學習 archaic、prolonged、discourse 的古代用法及文法。</li>
+<li>Part IV：整合 diatribe 的三種定義，建立完整的單字概念。</li>
+</ol>
+<p>特別值得注意的是：不要把 diatribe 的三種定義全部理解成「辱罵」。第一種著重憤怒與攻擊，第二種著重反諷與諷刺，第三種則是歷史上的冗長論述之意。</p>
+<h1>mp3</h1>
+<p><a href="/downloads/pdf_html_txt_to_mp3.py">pdf_html_txt_to_mp3.py</a> 可以將 <a href="/downloads/diatribe.txt">diatribe.txt</a> 轉為:<br><audio id="local-soong" src="https://cycu.org/learning/downloads/diatribe_1.mp3"></audio> <a onclick="document.getElementById('local-soong').play();" style="text-decoration: underline; color: blue; cursor: pointer;">diatribe_1.mp3<br></a></p>
 <h1>啟動</h1>
+
 
 
 
@@ -6264,6 +6931,22 @@ EXIT
 </pre>
 <p><br></p>
 <h1>藍芽喇叭</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6882,6 +7565,22 @@ SPK- ───────── 喇叭 -
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>列出目前 cp 值最高的主動式喇叭五套，單價在台幣兩萬以內，並詳細分析各套特點以及入選原因。</p>
 <h4><strong>2026 年 CP 值最高的五套主動式喇叭推薦</strong></h4>
 <p>如果預算設定在 <strong>新台幣 20,000 元以內（一套左右聲道、一對喇叭）</strong>，目前值得優先考慮的產品，不應只看輸出瓦數或品牌知名度，而應該綜合以下條件：</p>
@@ -7375,6 +8074,22 @@ SPK- ───────── 喇叭 -
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>EDIFIER S3000MKII 深度解析：設計架構、單體技術、音質特性與實際評價</p>
 <p>值得深入考慮的 Hi-Fi 主動式喇叭 2.0 聲道 256W RMS</p>
 <p>EDIFIER S3000MKII 是一款值得認真研究的產品，原因不只是它標示了 256W 功率，而是它把幾種原本常見於不同價位音響系統的設計整合在一起：</p>
@@ -7731,6 +8446,22 @@ SPK- ───────── 喇叭 -
 </ol>
 <p>因為這會直接影響你是否需要再花費數千至上萬元購買 DAC，也能避免重複投資。</p>
 <h1>擴音機</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8816,6 +9547,22 @@ SPK- ───────── 喇叭 -
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <h4>高 CP 值 D 類音響擴大機與喇叭推薦、比較及購買指南</h4>
 <p>如果要自己組裝一套音質好、價格合理、可以長期使用的桌上型或家庭音響， D 類（Class D）擴大機是目前 DIY 最值得考慮的選擇之一。</p>
 <p>不過，選擇 D 類擴大機時，有一個很重要的觀念：</p>
@@ -9687,6 +10434,22 @@ SPK- ───────── 喇叭 -
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>首先要釐清一個容易混淆的地方：O-NOORUS A80 與 AIYIMA A80 是兩台不同的擴大機。兩者都叫 A80，但使用的擴大晶片、輸入介面、輸出功率與產品定位都不同。</p>
 <p>如果你指的是 O-NOORUS A80（Infineon MA12070），它是一台體積很小、具備 USB-C、藍牙、RCA、超低音輸出的 D 類綜合擴大機；如果你指的是 AIYIMA A80（TI TPA3255），則是功率與數位輸入規格更高、功能更完整的另一個級別。以下會以 O-NOORUS A80 為主角，並把兩者分開比較，避免買錯。</p>
 <h4>一、O-NOORUS A80：小體積、功能完整的入門 Hi-Fi 擴大機</h4>
@@ -10280,8 +11043,40 @@ SPK- ───────── 喇叭 -
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p><a href="https://www.amazon.com/dp/B0F8PNFBTL">Sony SS-CS5M2 on Amazon</a></p>
 <h1>Rust</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10517,6 +11312,22 @@ cd hello_rust
 </table>
 <p>官方教材已經更新到 Rust 2024 Edition，建議優先使用新版內容，不要只依賴數年前的舊版 PDF。</p>
 <h2>mp3 播放器</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
