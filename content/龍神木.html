@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>龍神木</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Learning (學習)</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="大學.html">大學</a></li>
+<li><a href="胡適文存.html">胡適文存</a></li>
+<li><a href="練字.html">練字</a></li>
+<li><a href="Diatribe.html">Diatribe</a></li>
+<li><a href="Eulogy.html">Eulogy</a></li>
+<li><a href="提點.html">提點</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="植物繁殖.html">植物繁殖</a><ul class="dropdown">
+<li><a href="仙人掌.html">仙人掌</a></li>
+<li><a href="龍神木.html">龍神木</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="mp3.html">mp3</a><ul class="dropdown">
+<li><a href="Diatribe_mp3.html">Diatribe_mp3</a></li>
+<li><a href="Eulogy_mp3.html">Eulogy_mp3</a></li>
+</ul>
+</li>
+<li><a href="啟動.html">啟動</a></li>
+<li class="has-children"><a href="藍芽喇叭.html">藍芽喇叭</a><ul class="dropdown">
+<li class="has-children"><a href="主動喇叭.html">主動喇叭</a><ul class="dropdown">
+<li><a href="S3000MKII.html">S3000MKII</a></li>
+</ul>
+</li>
+<li><a href="擴音機.html">擴音機</a></li>
+<li class="has-children"><a href="D類擴音機.html">D類擴音機</a><ul class="dropdown">
+<li><a href="O-NOORUS.html">O-NOORUS</a></li>
+</ul>
+</li>
+<li><a href="喇叭.html">喇叭</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="Rust.html">Rust</a><ul class="dropdown">
+<li><a href="mp3 播放器.html">mp3 播放器</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>龍神木</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="仙人掌.html">Previous: 仙人掌</a></div>
+<div class="next"><a href="mp3.html">Next: mp3</a> &gt;&gt;</div>
+</nav>
+
+<h4>龍神木仙人掌的繁殖方法與詳細操作步驟</h4>
+<p>龍神木是仙人掌科龍神木屬植物，學名為 Myrtillocactus geometrizans，英文常稱 Blue Candle Cactus。</p>
+<p>它原產於墨西哥一帶，具有藍綠色莖部、明顯稜線及柱狀分枝的特徵，生長速度相對快，適應能力強，也是園藝界非常受歡迎的嫁接砧木。</p>
+<p>龍神木最大的繁殖優勢是：可以利用枝條扦插，直接繁殖出與母株具有相同主要遺傳特徵的新植株。</p>
+<p>如果是家庭栽培，最推薦扦插繁殖；如果是仙人掌育苗場，則可以採用扦插、種子及砧木培育相互搭配的方式。</p>
+<h4>一、龍神木的四種主要繁殖方式</h4>
+<ol>
+<li>枝條扦插繁殖</li>
+</ol>
+<p>最推薦利用健康枝條切下，待傷口癒合後種植，等待生根。操作容易、繁殖速度快。</p>
+<ol start="2">
+<li>種子繁殖</li>
+</ol>
+<p>利用成熟果實取得種子，播種培育。適合大量育苗及培育不同個體。</p>
+<ol start="3">
+<li>側枝分離繁殖</li>
+</ol>
+<p>將母株自然長出的側枝分離，乾燥傷口後獨立種植。</p>
+<ol start="4">
+<li>嫁接繁殖</li>
+</ol>
+<p>利用龍神木作為砧木，嫁接其他仙人掌。特別適合培育特殊品種及加速接穗生長。</p>
+<h4>二、第一種：龍神木枝條扦插繁殖</h4>
+<p>首選繁殖方式 1. 扦插繁殖的原理</p>
+<p>龍神木的莖部具有再生能力。</p>
+<p>當枝條與母株分離後，只要切口沒有感染腐爛，經過乾燥癒合，便能在基部形成新的根系。</p>
+<p>新根建立後，枝條就能獨立吸收水分及養分，成為新的龍神木植株。</p>
+<h4>2. 適合繁殖的季節</h4>
+<p>以春季至初秋、植株正在生長且溫度穩定時較適合。</p>
+<table>
+<thead>
+<tr>
+<th>季節</th>
+<th>繁殖建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>春季</td>
+<td>非常適合</td>
+</tr>
+<tr>
+<td>夏季</td>
+<td>適合，但需防止高溫悶濕</td>
+</tr>
+<tr>
+<td>秋季</td>
+<td>適合，注意後續低溫</td>
+</tr>
+<tr>
+<td>冬季</td>
+<td>不優先建議，生根速度可能較慢</td>
+</tr>
+</tbody>
+</table>
+<p>台灣中部的春季及初秋通常是很好的操作時段。夏季若遇到長時間降雨或高濕環境，應避免傷口及介質持續潮濕。</p>
+<h4>3. 準備工具及材料</h4>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消毒過的鋒利刀具</td>
+<td>切取枝條</td>
+</tr>
+<tr>
+<td>75%酒精</td>
+<td>刀具消毒</td>
+</tr>
+<tr>
+<td>厚手套及夾具</td>
+<td>避免刺傷</td>
+</tr>
+<tr>
+<td>乾燥托盤</td>
+<td>放置插穗</td>
+</tr>
+<tr>
+<td>浮石</td>
+<td>增加排水性</td>
+</tr>
+<tr>
+<td>赤玉土</td>
+<td>提供支撐</td>
+</tr>
+<tr>
+<td>珍珠石</td>
+<td>增加透氣性</td>
+</tr>
+<tr>
+<td>有排水孔花盆</td>
+<td>後續種植</td>
+</tr>
+<tr>
+<td>標籤</td>
+<td>記錄繁殖日期</td>
+</tr>
+</tbody>
+</table>
+<h4>4. 詳細扦插操作步驟</h4>
+<p>步驟一：選擇健康母株</p>
+<p>選擇生長良好的龍神木。</p>
+<p>理想條件：</p>
+<ul>
+<li>莖部飽滿。</li>
+<li>顏色呈健康藍綠色。</li>
+<li>沒有黑褐色腐爛。</li>
+<li>沒有蟲害。</li>
+<li>枝條沒有明顯受傷。</li>
+<li>母株根系健康。</li>
+</ul>
+<p>建議選擇已經木質化程度適中、成熟而健康的枝條，不宜選取太嫩或已經老化腐爛的部分。</p>
+<p>步驟二：切取插穗</p>
+<p>操作方法：</p>
+<ol>
+<li>先將刀具清潔並消毒。</li>
+<li>選擇健康側枝。</li>
+<li>確認切割位置。</li>
+<li>使用鋒利刀具一次切斷。</li>
+<li>避免反覆切割造成組織破碎。</li>
+<li>將插穗平放在乾淨托盤上。</li>
+</ol>
+<p>建議插穗規格：</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>插穗長度</td>
+<td>約10～15公分</td>
+</tr>
+<tr>
+<td>插穗粗度</td>
+<td>依母株枝條大小選擇</td>
+</tr>
+<tr>
+<td>切口</td>
+<td>平整、沒有破碎</td>
+</tr>
+<tr>
+<td>插穗狀態</td>
+<td>健康、飽滿</td>
+</tr>
+</tbody>
+</table>
+<p>這個長度適合一般家庭育苗，不是硬性限制。較粗的插穗也可以繁殖，但傷口乾燥時間通常較長。</p>
+<p>步驟三：傷口乾燥及癒合</p>
+<p>這是龍神木扦插成功最重要的環節。</p>
+<p>操作方法：</p>
+<ol>
+<li>將插穗放置於陰涼通風處。</li>
+<li>避免陽光直射。</li>
+<li>不要將插穗放在潮濕地面。</li>
+<li>不要立即種入濕潤介質。</li>
+<li>等待切口形成乾燥、堅硬的癒合層。</li>
+</ol>
+<p>一般可先觀察數天至兩週，粗大枝條可能需要更久。</p>
+<p>判斷是否完成癒合：</p>
+<ul>
+<li>切口表面已乾燥。</li>
+<li>沒有滲水。</li>
+<li>沒有濕軟現象。</li>
+<li>切面形成乾燥的保護層。</li>
+</ul>
+<p>美國亞利桑那大學植物園的資料也指出，龍神木扦插應先讓切口完全癒合，再種入介質，並保持偏乾以促進發根。</p>
+<p>步驟四：準備扦插介質</p>
+<p>推薦龍神木使用偏礦物質、排水良好的介質。</p>
+<p>以下是一個家庭栽培參考配方：</p>
+<table>
+<thead>
+<tr>
+<th>介質</th>
+<th>比例</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浮石</td>
+<td>40%</td>
+<td>排水及通氣</td>
+</tr>
+<tr>
+<td>赤玉土</td>
+<td>30%</td>
+<td>支撐植株</td>
+</tr>
+<tr>
+<td>珍珠石</td>
+<td>20%</td>
+<td>增加孔隙</td>
+</tr>
+<tr>
+<td>泥炭土或椰纖</td>
+<td>10%</td>
+<td>保留少量水分</td>
+</tr>
+</tbody>
+</table>
+<p>如果台灣夏季濕度很高，或栽培環境通風較差，可以進一步降低有機介質比例。</p>
+<p>步驟五：進行扦插種植</p>
+<p>實際操作：</p>
+<ol>
+<li>選擇底部有排水孔的花盆。</li>
+<li>裝入乾燥的混合介質。</li>
+<li>在中央挖出適當深度的洞。</li>
+<li>將插穗癒合端朝下。</li>
+<li>插入約3～5公分，依插穗大小調整。</li>
+<li>輕輕固定周圍介質。</li>
+<li>必要時使用支架固定植株。</li>
+</ol>
+<p>注意：不可以將枝條插得太深，否則莖部容易因為長期接觸潮濕介質而腐爛。</p>
+<p>步驟六：發根管理</p>
+<p>扦插完成後，進入發根階段。</p>
+<p>管理原則：</p>
+<ul>
+<li>光照：明亮散射光。</li>
+<li>溫度：以約20～30°C的溫暖環境為宜。</li>
+<li>通風：保持空氣流通。</li>
+<li>水分：初期不要大量澆水。</li>
+<li>介質：保持偏乾。</li>
+<li>施肥：尚未發根前不需要施肥。</li>
+</ul>
+<p>不要每天拔起插穗檢查根部，因為新生根非常脆弱，容易受到破壞。</p>
+<p>步驟七：確認生根</p>
+<p>以下幾個現象可以作為判斷依據：</p>
+<ol>
+<li>插穗逐漸固定，不再輕易晃動。</li>
+<li>枝條保持飽滿。</li>
+<li>頂端出現新的生長。</li>
+<li>盆底可能開始出現新根。</li>
+</ol>
+<p>通常需要數週至數個月，實際時間會受溫度、枝條粗細及環境影響。</p>
+<p>步驟八：恢復正常養護</p>
+<p>當確認根系已經建立：</p>
+<ul>
+<li>逐步增加光照。</li>
+<li>介質乾燥後再充分澆水。</li>
+<li>生長穩定後再考慮施用稀薄仙人掌肥料。</li>
+<li>避免突然暴曬。</li>
+<li>注意盆底不能積水。</li>
+</ul>
+<h4>三、第二種：龍神木種子繁殖</h4>
+<h4>1. 種子來源</h4>
+<p>龍神木成熟後會開花並結出果實，果實成熟時通常呈藍紫色至深紫色。</p>
+<p>果實內含有黑色種子，可以採收後進行播種。</p>
+<h4>2. 種子採收步驟</h4>
+<ol>
+<li>選擇成熟、顏色較深的果實。</li>
+<li>將果實採下。</li>
+<li>剖開果實，取出種子。</li>
+<li>加水輕輕搓洗，去除果肉。</li>
+<li>使用細網篩將種子留下。</li>
+<li>再用清水洗淨。</li>
+<li>放在陰涼通風處晾乾。</li>
+</ol>
+<p>注意：果肉必須清除乾淨，否則播種時容易發霉。</p>
+<h4>3. 播種介質配方</h4>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>細赤玉土</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>珍珠石</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>蛭石</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>細泥炭土</td>
+<td>10%</td>
+</tr>
+</tbody>
+</table>
+<p>使用乾淨的育苗盆，介質表面應平整。</p>
+<h4>4. 播種詳細步驟</h4>
+<ol>
+<li>將育苗介質放入淺盆。</li>
+<li>先充分潤濕介質。</li>
+<li>將種子均勻撒在表面。</li>
+<li>不需要深埋種子。</li>
+<li>使用透明育苗蓋維持濕度。</li>
+<li>放在明亮散射光處。</li>
+<li>維持約20～30°C的環境。</li>
+<li>定期檢查是否有發霉或積水。</li>
+</ol>
+<p>龍神木種子在適合的環境下可以順利發芽，發芽時間依種子品質及環境而異。</p>
+<h4>5. 幼苗管理</h4>
+<p>幼苗階段特別容易受到高溫、強光及黴菌影響。</p>
+<p>建議：</p>
+<ul>
+<li>初期維持適當濕度。</li>
+<li>避免強烈陽光直射。</li>
+<li>逐漸增加通風。</li>
+<li>不要太早施肥。</li>
+<li>幼苗長大後逐步分盆。</li>
+</ul>
+<p>種子繁殖最大的缺點是培育成適合嫁接使用的砧木，需要比扦插更長的時間。</p>
+<h4>四、第三種：側枝分離繁殖</h4>
+<p>龍神木具有分枝生長的特性，成熟植株常會長出多個側枝。</p>
+<p>這些側枝可以利用扦插的方式獨立繁殖。</p>
+<h4>操作步驟</h4>
+<p>步驟一：選擇側枝</p>
+<p>選擇健康、已經具有一定粗度的側枝。</p>
+<p>步驟二：切除側枝</p>
+<p>使用消毒刀具，在側枝與母株連接的位置切除。</p>
+<p>步驟三：傷口處理</p>
+<p>將側枝放在乾燥通風處，等待切口形成完整癒合層。</p>
+<p>步驟四：獨立種植</p>
+<p>準備乾燥的礦物介質，將側枝固定在花盆內。</p>
+<p>步驟五：等待發根</p>
+<p>維持溫暖、通風及明亮環境，等到根系建立後再逐漸恢復正常澆水。</p>
+<p>這種方式與枝條扦插的原理相同，差別主要在於插穗是從母株自然形成的側枝取得。</p>
+<h4>五、第四種：利用龍神木作為嫁接砧木</h4>
+<p>這是龍神木非常重要的園藝用途。</p>
+<p>龍神木生長較快、莖部具有一定支撐力，因此常被用來嫁接其他生長較慢或需要砧木支持的仙人掌。</p>
+<h4>1. 常見嫁接對象</h4>
+<ul>
+<li>緋牡丹。</li>
+<li>彩色裸萼球。</li>
+<li>部分星球類。</li>
+<li>部分生長緩慢的球形仙人掌。</li>
+<li>特殊斑錦及綴化仙人掌。</li>
+</ul>
+<h4>2. 嫁接操作概念</h4>
+<p>【龍神木屬】龍神木(M.geometrizans)</p>
+<p>基本流程：</p>
+<ol>
+<li>選擇健康、正在生長的龍神木作為砧木。</li>
+<li>選擇健康接穗。</li>
+<li>使用消毒刀具準備平整切面。</li>
+<li>將接穗放置於砧木切面。</li>
+<li>使兩者的維管束環適當重疊。</li>
+<li>使用固定材料保持接合。</li>
+<li>放在明亮散射光環境。</li>
+<li>等待接合組織癒合。</li>
+<li>確認接穗穩定後，逐漸恢復正常管理。</li>
+</ol>
+<p>注意：嫁接是利用龍神木培育其他仙人掌，不等於直接繁殖出新的龍神木。如果目的是增加龍神木數量，仍以枝條扦插為主要方法。</p>
+<h4>六、龍神木扦插的介質及環境最佳化</h4>
+<p>這個部分對台灣栽培者特別重要。</p>
+<p>龍神木雖然相對強健，但扦插階段的根系尚未建立，最怕的問題是切口腐爛及介質長期潮濕。</p>
+<h4>1. 建議介質配方</h4>
+<p>建議先採用以下配方：</p>
+<p>龍神木扦插介質配方</p>
+<p>浮石</p>
+<p>40%</p>
+<p>赤玉土</p>
+<p>30%</p>
+<p>珍珠石</p>
+<p>20%</p>
+<p>泥炭土或椰纖</p>
+<p>10%</p>
+<p>比例為體積比，可依當地環境及介質顆粒調整。</p>
+<p>如果是在彰化等夏季炎熱、濕度較高的環境，可以使用更偏礦物性的配方，例如減少泥炭土比例，增加浮石或火山石。</p>
+<h4>2. 發根期間環境控制</h4>
+<table>
+<thead>
+<tr>
+<th>管理項目</th>
+<th>建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>溫度</td>
+<td>約20～30°C</td>
+</tr>
+<tr>
+<td>光照</td>
+<td>明亮散射光</td>
+</tr>
+<tr>
+<td>通風</td>
+<td>良好</td>
+</tr>
+<tr>
+<td>介質</td>
+<td>排水快速</td>
+</tr>
+<tr>
+<td>空氣濕度</td>
+<td>不必刻意提高</td>
+</tr>
+<tr>
+<td>澆水</td>
+<td>未生根前避免頻繁澆水</td>
+</tr>
+<tr>
+<td>施肥</td>
+<td>發根前不施肥</td>
+</tr>
+</tbody>
+</table>
+<h4>3. 發根成功的判斷</h4>
+<p>最可靠的判斷是根系已經建立，而不是只看植株是否保持綠色。</p>
+<p>可以觀察：</p>
+<ul>
+<li>插穗逐漸固定。</li>
+<li>植株沒有持續萎縮。</li>
+<li>生長點開始活動。</li>
+<li>盆底出現新根。</li>
+</ul>
+<h4>七、龍神木繁殖常見問題與解決方式</h4>
+<table>
+<thead>
+<tr>
+<th>問題</th>
+<th>原因</th>
+<th>解決方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>切口黑化</td>
+<td>傷口感染或腐爛</td>
+<td>切除腐爛組織，重新癒合</td>
+</tr>
+<tr>
+<td>插穗一直不發根</td>
+<td>環境太冷或植株休眠</td>
+<td>選擇溫暖生長季節</td>
+</tr>
+<tr>
+<td>莖部變軟</td>
+<td>根部或切口腐爛</td>
+<td>檢查組織，必要時重新扦插</td>
+</tr>
+<tr>
+<td>表皮皺縮</td>
+<td>水分不足或尚未發根</td>
+<td>先確認根系，不要急著大量澆水</td>
+</tr>
+<tr>
+<td>顏色變綠</td>
+<td>蠟粉受損或光照變化</td>
+<td>改善光照，避免摩擦表皮</td>
+</tr>
+<tr>
+<td>植株徒長</td>
+<td>長期光照不足</td>
+<td>逐漸增加日照</td>
+</tr>
+<tr>
+<td>基部發黑</td>
+<td>長期潮濕、排水不良</td>
+<td>改善介質及通風</td>
+</tr>
+</tbody>
+</table>
+<p>特別提醒：龍神木表面的藍白色蠟粉是重要的觀賞特徵，搬動時盡量握住盆器或使用保護工具，不要直接摩擦莖部，否則會留下較深色的手印。</p>
+<h4>八、龍神木繁殖實際時程表</h4>
+<p>以下是枝條扦插的參考管理時程，不是保證生根的固定日期。</p>
+<table>
+<thead>
+<tr>
+<th>時間</th>
+<th>操作內容</th>
+<th>管理重點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第1天</td>
+<td>切取枝條</td>
+<td>選擇健康母株</td>
+</tr>
+<tr>
+<td>第2～14天</td>
+<td>傷口癒合</td>
+<td>保持乾燥通風</td>
+</tr>
+<tr>
+<td>第2週以後</td>
+<td>上盆</td>
+<td>使用乾燥介質</td>
+</tr>
+<tr>
+<td>第3～6週</td>
+<td>發根觀察</td>
+<td>避免頻繁拔起</td>
+</tr>
+<tr>
+<td>第6～8週以後</td>
+<td>檢查生根狀況</td>
+<td>確認根系建立</td>
+</tr>
+<tr>
+<td>第2～3個月</td>
+<td>恢復生長管理</td>
+<td>逐步增加日照</td>
+</tr>
+<tr>
+<td>第3～6個月</td>
+<td>培育砧木</td>
+<td>依生長狀況施肥及換盆</td>
+</tr>
+</tbody>
+</table>
+<p>實際速度會因枝條粗細、溫度及光照而有所不同。</p>
+<h4>九、龍神木大量繁殖的建議方法</h4>
+<p>如果目的是園藝育苗或商業繁殖，建議採用「母株培育＋枝條扦插＋砧木生產」的方式。</p>
+<h4>生產流程</h4>
+<p>第一階段：建立健康母株</p>
+<p>選擇生長良好、分枝多的龍神木</p>
+<p>第二階段：切取成熟枝條</p>
+<p>依枝條粗細及母株生長狀況取材</p>
+<p>第三階段：傷口乾燥癒合</p>
+<p>確認切口完全乾燥</p>
+<p>第四階段：扦插發根</p>
+<p>控制水分、溫度及通風</p>
+<p>第五階段：培育成熟砧木</p>
+<p>建立根系，培育健康莖部</p>
+<p>第六階段：嫁接或販售</p>
+<p>作為嫁接砧木或獨立盆栽出售</p>
+<p>這種方式的優點是可以持續利用母株產生新的枝條，不必每次都從種子開始培育。</p>
+<h4>十、龍神木與福祿龍神木的繁殖差異</h4>
+<p>這一點值得特別注意，因為市面上有時會把兩者混在一起販售。</p>
+<p>Myrtillocactus Geometrizans | Blue Candle Cactus – Lazy Gardens</p>
+<p>一般龍神木</p>
+<p>莖部呈藍綠色，具有明顯稜線，常有柱狀分枝。</p>
+<p>福祿龍神木</p>
+<p>莖部呈現特殊瘤狀、乳突狀的畸形生長，具有特殊觀賞價值。</p>
+<p>兩者的繁殖策略需要區別：</p>
+<ul>
+<li>一般龍神木：可以採用種子或扦插繁殖。</li>
+<li>福祿龍神木：若要保留特殊的畸形外觀，應優先採用具有相同特徵的枝條進行無性繁殖。</li>
+<li>由福祿龍神木種子長出的後代，不保證會保留母株的特殊外觀。</li>
+</ul>
+<h4>十一、針對龍神木，最推薦的實務方案</h4>
+<table>
+<thead>
+<tr>
+<th>繁殖目的</th>
+<th>最推薦方式</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>家庭增加植株</td>
+<td>枝條扦插</td>
+<td>操作簡單</td>
+</tr>
+<tr>
+<td>大量繁殖</td>
+<td>枝條扦插</td>
+<td>可利用母株持續取材</td>
+</tr>
+<tr>
+<td>培育嫁接砧木</td>
+<td>扦插及種子</td>
+<td>可建立不同規格砧木</td>
+</tr>
+<tr>
+<td>保存特殊造型</td>
+<td>扦插</td>
+<td>保留母株主要特徵</td>
+</tr>
+<tr>
+<td>培育新品系</td>
+<td>種子</td>
+<td>可觀察不同個體變異</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4><strong>龍神木仙人掌的栽培與照顧完整指南</strong></h4>
+<p>龍神木是相當具有觀賞價值的柱狀仙人掌，特色是直立的藍綠色或灰綠色莖體、明顯的稜線，以及隨著年齡增長逐漸形成的樹狀姿態。它適合盆栽，也可以在氣候適宜的環境中種植於庭院，具有耐旱、喜陽光、生命力強等特性。</p>
+<p>不過，龍神木有一個很重要的栽培觀念：</p>
+<p><strong>它雖然耐旱，卻不代表不需要水；它雖然喜歡陽光，卻不代表幼株可以突然接受全天候烈日。</strong></p>
+<p>要把龍神木養得粗壯、挺拔、顏色漂亮，最重要的是掌握光照、介質、澆水、通風及溫度五個條件。</p>
+<h4><strong>一、龍神木的植物特性</strong></h4>
+<p><strong>中文名稱：</strong> 龍神木、龍神柱</p>
+<p><strong>學名：</strong> <em>Myrtillocactus geometrizans</em></p>
+<p><strong>科別：</strong> 仙人掌科（Cactaceae）</p>
+<p><strong>屬別：</strong> 龍神木屬（Myrtillocactus）</p>
+<p><strong>原產地：</strong> 墨西哥</p>
+<p><strong>生長型態：</strong> 多年生大型柱狀仙人掌。</p>
+<h4><strong>1. 外觀與生長特性</strong></h4>
+<p>龍神木有幾個很值得觀察的特徵：</p>
+<ul>
+<li><strong>藍綠色表皮：</strong> 莖表面具有白色蠟質粉層，呈現藍綠色或青灰色。</li>
+<li><strong>柱狀生長：</strong> 幼株通常呈現單一柱狀，成熟後可能從基部或莖部長出分枝。</li>
+<li><strong>稜線：</strong> 莖體具有明顯的縱向稜線，通常約五稜。</li>
+<li><strong>刺座：</strong> 稜線上排列刺座，長出短刺。</li>
+<li><strong>生長速度：</strong> 在光照充足、溫度適合、根系健康的條件下，生長相當快。</li>
+<li><strong>植株高度：</strong> 原生環境成熟植株可以達到數公尺，甚至約5公尺。</li>
+</ul>
+<h4><strong>2. 龍神木的特殊用途</strong></h4>
+<p>龍神木除了觀賞，也是一種很重要的仙人掌嫁接砧木。</p>
+<p>主要原因包括：</p>
+<ol>
+<li>生長速度快，可以提供嫁接植物所需的養分與水分。</li>
+<li>莖部粗壯，能夠支撐嫁接後的植株。</li>
+<li>根系發育良好，適合培養成嫁接砧木。</li>
+<li>繁殖容易，可以透過扦插大量培育。</li>
+</ol>
+<p>如果未來想嘗試仙人掌嫁接，龍神木是一個很值得學習的入門砧木。</p>
+<h4><strong>3. 容易混淆的園藝品種</strong></h4>
+<p><strong>福祿龍神木（玉乳柱）</strong></p>
+<p>園藝變異型，莖部具有特殊的乳突狀凸起，外型與一般龍神木很不相同。</p>
+<p><strong>一般龍神木</strong></p>
+<p>具有規則的縱向稜線，莖部較平滑，容易形成高大的柱狀分枝。</p>
+<p>兩者的基本栽培原則相似，但福祿龍神木的特殊莖型需要特別留意通風及積水問題。</p>
+<h4><strong>二、台灣環境下的光照管理</strong></h4>
+<p>這是龍神木能否長得漂亮的第一個關鍵。</p>
+<p>龍神木原產於墨西哥乾燥地區，喜歡明亮、日照充足的環境。</p>
+<h4><strong>1. 每天需要多少陽光？</strong></h4>
+<p>建議依照植株狀況安排：</p>
+<table>
+<thead>
+<tr>
+<th>栽培階段</th>
+<th>建議日照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>剛購買的小苗</td>
+<td>每日2～3小時柔和日照</td>
+</tr>
+<tr>
+<td>已適應環境的幼株</td>
+<td>每日4～6小時</td>
+</tr>
+<tr>
+<td>成熟植株</td>
+<td>每日約5～8小時，視氣溫調整</td>
+</tr>
+<tr>
+<td>夏季高溫期</td>
+<td>避免長時間猛烈西曬</td>
+</tr>
+</tbody>
+</table>
+<p>以上是栽培起點，不是絕對時數；日照強度、遮陰程度及通風也會影響結果。</p>
+<h4><strong>2. 台灣夏季應該如何處理？</strong></h4>
+<p>台灣夏季與墨西哥乾燥環境有很大的不同。</p>
+<p>台灣夏季有三個問題：</p>
+<ul>
+<li>高溫。</li>
+<li>高濕度。</li>
+<li>午後雷陣雨及連續降雨。</li>
+</ul>
+<p>因此，建議：</p>
+<p><strong>春季：</strong> 可以逐漸增加日照，讓植株充分接受陽光。</p>
+<p><strong>夏季：</strong> 早晨接受陽光，午後適度遮陰，尤其避免盆土長期潮濕。</p>
+<p><strong>秋季：</strong> 恢復較長時間日照，通常是很適合生長的時期。</p>
+<p><strong>冬季：</strong> 只要溫度許可，就盡量保持明亮及充足日照。</p>
+<h4><strong>3. 如何判斷光照不足？</strong></h4>
+<p>如果發現以下情形，就應該檢查光照：</p>
+<ul>
+<li>新長出的莖越來越細。</li>
+<li>植株逐漸偏向窗戶或陽光方向。</li>
+<li>原本粗壯的柱體變得細長。</li>
+<li>莖部顏色變得較淡。</li>
+</ul>
+<p>這種現象稱為徒長。</p>
+<p>需要注意，龍神木的白色蠟粉是自然形成的保護層，不應為了讓表面更漂亮而擦拭。</p>
+<h4><strong>三、盆器與土壤介質的配置</strong></h4>
+<p>這是台灣栽培龍神木最值得重視的部分。</p>
+<p>墨西哥原生環境的土壤排水條件與台灣一般庭園土壤不同。尤其台灣雨季長，如果直接使用一般培養土，很容易產生根部腐爛問題。</p>
+<h4><strong>1. 建議使用的盆器</strong></h4>
+<p>建議：</p>
+<ul>
+<li>素燒陶盆：透氣性良好。</li>
+<li>塑膠盆：重量輕，但澆水後乾燥速度較慢。</li>
+<li>水泥盆：穩定性好，適合較高大的龍神木。</li>
+</ul>
+<p>盆器底部必須有排水孔。</p>
+<p>龍神木長高後，重心會逐漸上移，因此盆器除了考慮根系空間，也要考慮防止傾倒。</p>
+<h4><strong>2. 推薦介質比例</strong></h4>
+<p>建議採用以下配方作為台灣環境的起始配方：</p>
+<p><strong>龍神木栽培介質配方</strong></p>
+<h4><strong>70%</strong></h4>
+<p><strong>無機顆粒介質</strong></p>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>比例</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>赤玉土或硬質顆粒土</td>
+<td>30%</td>
+<td>保持孔隙與根系環境</td>
+</tr>
+<tr>
+<td>浮石</td>
+<td>20%</td>
+<td>排水、透氣</td>
+</tr>
+<tr>
+<td>火山石</td>
+<td>20%</td>
+<td>增加結構與透氣</td>
+</tr>
+<tr>
+<td>泥炭土或椰纖土</td>
+<td>20%</td>
+<td>保水及提供部分有機質</td>
+</tr>
+<tr>
+<td>腐熟堆肥或優質培養土</td>
+<td>10%</td>
+<td>提供少量有機質</td>
+</tr>
+</tbody>
+</table>
+<p>無機介質合計70%，有機介質合計30%。這是建議配方，可依環境調整。</p>
+<p>如果栽培位置是戶外、經常淋雨的陽台，建議將無機介質提高至80%左右。</p>
+<p>如果是有遮雨棚、通風良好的環境，70：30通常可以作為起點。</p>
+<h4><strong>3. 為什麼不能使用一般泥土？</strong></h4>
+<p>一般庭園土可能有以下問題：</p>
+<ul>
+<li>黏土比例太高。</li>
+<li>澆水後乾燥速度慢。</li>
+<li>長期積水使根部缺氧。</li>
+<li>雨季容易發生根腐病。</li>
+</ul>
+<p>龍神木並不是完全不需要有機質，而是需要讓水分能夠順利排出，同時保留適量水分供根系吸收。</p>
+<h4><strong>四、澆水方法：龍神木最重要的日常照顧</strong></h4>
+<p>龍神木是耐旱植物，但在生長期間仍然需要水分。</p>
+<p>正確原則是：</p>
+<p><strong>介質乾透後再澆水，澆水時充分澆透，並讓多餘水分完全排出。</strong></p>
+<p>不要採取每天只澆一點點水的方式。</p>
+<h4><strong>1. 四季澆水參考</strong></h4>
+<p>以下是排水良好的盆栽、已經生根植株的參考頻率：</p>
+<table>
+<thead>
+<tr>
+<th>季節</th>
+<th>澆水參考</th>
+<th>注意事項</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>春季</td>
+<td>約5～10天</td>
+<td>生長逐漸活躍</td>
+</tr>
+<tr>
+<td>夏季</td>
+<td>約3～7天</td>
+<td>高溫生長時需水增加，但雨天不澆</td>
+</tr>
+<tr>
+<td>秋季</td>
+<td>約5～10天</td>
+<td>維持正常生長</td>
+</tr>
+<tr>
+<td>冬季</td>
+<td>約14～30天或更久</td>
+<td>低溫時減少澆水</td>
+</tr>
+</tbody>
+</table>
+<p>這些天數不是固定時程。實際上必須看盆土乾燥程度、盆器材質、植株大小和天氣。</p>
+<h4><strong>2. 正確的澆水步驟</strong></h4>
+<ol>
+<li>先檢查盆土是否已經乾燥。</li>
+<li>可以用竹籤插入介質，觀察是否仍有濕土附著。</li>
+<li>確認盆內大致乾透後再澆水。</li>
+<li>緩慢澆水，直到盆底排水孔流出水。</li>
+<li>倒掉底盤積水。</li>
+</ol>
+<p>特別注意：夏季即使天氣很熱，如果連續下雨、盆土仍然濕潤，也不應為了遵守澆水時程而再澆水。</p>
+<h4><strong>3. 如何判斷缺水？</strong></h4>
+<p>龍神木缺水時可能會有：</p>
+<ul>
+<li>莖體稍微失去飽滿感。</li>
+<li>表面出現輕微皺縮。</li>
+<li>生長速度減慢。</li>
+</ul>
+<p>但若莖體變軟、發黑或出現水浸狀斑塊，則必須考慮根腐或莖腐，而不是直接判定缺水。</p>
+<h4><strong>五、溫度與濕度管理</strong></h4>
+<p>龍神木喜歡溫暖的環境，對台灣大部分地區而言，溫度通常不是最大的問題，真正需要注意的是高溫與高濕同時出現時的盆土狀況。</p>
+<h4><strong>1. 建議溫度</strong></h4>
+<table>
+<thead>
+<tr>
+<th>溫度</th>
+<th>植株狀態與管理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15～30°C</td>
+<td>適合生長</td>
+</tr>
+<tr>
+<td>30～35°C</td>
+<td>可以生長，但要注意通風</td>
+</tr>
+<tr>
+<td>35°C以上</td>
+<td>注意盆器過熱及強烈日曬</td>
+</tr>
+<tr>
+<td>10～15°C</td>
+<td>生長逐漸減緩</td>
+</tr>
+<tr>
+<td>5～10°C</td>
+<td>減少澆水，避免潮濕</td>
+</tr>
+<tr>
+<td>5°C以下</td>
+<td>應採取防寒措施</td>
+</tr>
+</tbody>
+</table>
+<p>一般栽培資料建議冬季維持5°C以上，實際上幼株、剛扦插的植株及根系不健全的植株，應採取更保守的防寒措施。</p>
+<h4><strong>2. 台灣冬季照顧</strong></h4>
+<p>台灣冬季通常不至於非常嚴寒，但北部、山區及寒流來襲時仍然需要注意。</p>
+<p>建議：</p>
+<ul>
+<li>放在明亮且避風的位置。</li>
+<li>避免低溫時淋雨。</li>
+<li>盆土保持偏乾。</li>
+<li>不要在寒流期間施肥。</li>
+<li>不要讓盆器長時間接觸冰冷積水。</li>
+</ul>
+<h4><strong>3. 空氣濕度</strong></h4>
+<p>龍神木能夠適應一定程度的環境濕度，但不喜歡根部長期處於潮濕狀態。</p>
+<p>因此，台灣栽培最值得做的是：</p>
+<ul>
+<li>保持空氣流通。</li>
+<li>不要將植株密集排列。</li>
+<li>避免盆底積水。</li>
+<li>雨季採取適當遮雨措施。</li>
+</ul>
+<p>不需要刻意每天對龍神木噴水。</p>
+<h4><strong>六、施肥方法</strong></h4>
+<p>龍神木生長速度快，如果希望莖體粗壯、根系健康，適當施肥有幫助。</p>
+<p>不過，施肥的目的應該是促進健康生長，而不是讓植株短時間內快速抽高。</p>
+<h4><strong>1. 建議肥料</strong></h4>
+<table>
+<thead>
+<tr>
+<th>肥料種類</th>
+<th>主要用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>均衡型 NPK 10-10-10</td>
+<td>基本營養補充</td>
+</tr>
+<tr>
+<td>NPK 5-10-10</td>
+<td>磷、鉀比例較高的配方</td>
+</tr>
+<tr>
+<td>仙人掌專用液肥</td>
+<td>方便控制施肥濃度</td>
+</tr>
+<tr>
+<td>緩效型肥料</td>
+<td>長期少量提供養分</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>2. 施肥時間</strong></h4>
+<p>建議：</p>
+<ul>
+<li>春季：開始恢復生長時施肥。</li>
+<li>夏季：視生長狀況少量施肥。</li>
+<li>秋季：可以適度補充。</li>
+<li>冬季：停止或大幅減少施肥。</li>
+</ul>
+<p>使用液肥時，可以先按照產品標示濃度的1/4～1/2稀釋，每隔約4～6週施用一次，再觀察植株反應。</p>
+<p>不要在以下情況施肥：</p>
+<ol>
+<li>剛換盆、根系尚未恢復。</li>
+<li>剛完成扦插、尚未發根。</li>
+<li>植株有腐爛或病害。</li>
+<li>介質長期潮濕。</li>
+<li>天氣寒冷、植株停止生長。</li>
+</ol>
+<h4><strong>3. 如何讓龍神木長得粗壯？</strong></h4>
+<p>這是很多栽培者關心的問題。</p>
+<p>優先順序排列如下：</p>
+<ol>
+<li>提供充足而逐漸適應的陽光。</li>
+<li>建立健康、發達的根系。</li>
+<li>使用排水良好的介質。</li>
+<li>生長期間適度供水。</li>
+<li>少量、規律施肥。</li>
+</ol>
+<p><strong>不要為了讓龍神木快速長高而大量使用氮肥。</strong> 過量施肥可能使莖體生長過快、組織較軟，也可能造成肥傷。</p>
+<h4><strong>七、換盆與根系管理</strong></h4>
+<p>龍神木生長速度較快，因此不能一直使用原來的小盆。</p>
+<h4><strong>1. 什麼時候應該換盆？</strong></h4>
+<p>出現以下情況時，可以考慮換盆：</p>
+<ul>
+<li>根系已經從盆底排水孔伸出。</li>
+<li>植株高度增加，原盆不夠穩定。</li>
+<li>介質已經粉化、板結。</li>
+<li>澆水後排水速度明顯變慢。</li>
+<li>根系已經佔滿盆內空間。</li>
+</ul>
+<p>一般可以每1～2年檢查一次，不一定每年都要換盆。</p>
+<h4><strong>2. 換盆操作步驟</strong></h4>
+<p><strong>第一步：取出植株</strong></p>
+<p>先讓介質偏乾，再小心取出植株，避免傷害根部。</p>
+<p><strong>第二步：檢查根系</strong></p>
+<p>移除已經腐爛、發黑或有異味的根部，使用乾淨工具。</p>
+<p><strong>第三步：重新配置介質</strong></p>
+<p>使用新的排水型介質，讓根系自然分布，不要過度壓實。</p>
+<p><strong>第四步：固定植株</strong></p>
+<p>保持直立，必要時使用支柱暫時固定，避免根部受到晃動。</p>
+<h4><strong>3. 換盆後多久澆水？</strong></h4>
+<p>如果根部沒有受傷，可以先讓植株適應，再依介質乾燥情況澆水。</p>
+<p>如果換盆時有剪除根部，建議先保持乾燥、通風約5～7天，傷口癒合後再逐漸恢復澆水。</p>
+<p>不要在剛修剪根系後立即大量澆水。</p>
+<h4><strong>八、龍神木的繁殖方法</strong></h4>
+<p>龍神木有三種主要繁殖方式：</p>
+<ol>
+<li>扦插繁殖。</li>
+<li>種子繁殖。</li>
+<li>嫁接繁殖。</li>
+</ol>
+<p>其中，對一般家庭栽培者而言，<strong>扦插是最簡單、最實用的方法。</strong></p>
+<h4><strong>1. 扦插繁殖</strong></h4>
+<p>操作方式：</p>
+<p><strong>第一步：選擇健康枝條</strong></p>
+<p>選擇沒有病害、腐爛及蟲害的健康枝條。</p>
+<p><strong>第二步：切取枝條</strong></p>
+<p>使用消毒過的鋒利刀具切下適當長度的莖段。</p>
+<p>家庭繁殖可以先從約10～20公分的莖段開始。</p>
+<p><strong>第三步：讓切口乾燥</strong></p>
+<p>將枝條放置於陰涼、乾燥、通風的地方。</p>
+<p>讓切口形成乾燥的癒傷組織，通常需要數天至數週，應依切口大小及環境判斷，不要急著種植。</p>
+<p><strong>第四步：插入介質</strong></p>
+<p>將切口朝下，淺淺固定在乾燥的顆粒介質中。</p>
+<p>不需要埋得太深。</p>
+<p><strong>第五步：等待發根</strong></p>
+<p>保持明亮、通風，避免曝曬及雨淋。</p>
+<p>等到發根後，再逐漸恢復正常澆水。</p>
+<p>注意：不要因為枝條已經插入土中，就每天澆水。未發根的枝條無法有效吸收水分，過度澆水反而容易腐爛。</p>
+<h4><strong>2. 種子繁殖</strong></h4>
+<p>龍神木成熟後可以開花結果，果實成熟後可取得種子。</p>
+<p>基本方法：</p>
+<ol>
+<li>取得成熟果實。</li>
+<li>取出種子並清除果肉。</li>
+<li>使用乾淨、透氣的播種介質。</li>
+<li>將種子播在介質表面。</li>
+<li>保持適當濕度及溫暖環境。</li>
+<li>發芽後逐漸增加通風。</li>
+</ol>
+<p>種子繁殖的優點是可以一次培育大量植株，缺點是需要較長時間才能長成具有一定粗度的柱狀植株。</p>
+<h4><strong>3. 嫁接繁殖</strong></h4>
+<p>龍神木的嫁接應用非常廣泛。</p>
+<p>基本原理是：</p>
+<ul>
+<li>龍神木提供根系與下方莖部。</li>
+<li>被嫁接的仙人掌提供觀賞部分。</li>
+<li>兩者形成維管束連接後，水分與養分便能由砧木輸送到接穗。</li>
+</ul>
+<p>這種方法常用於生長較慢、根系較弱或自身光合作用能力不足的仙人掌。</p>
+<h4><strong>九、常見病蟲害與處理</strong></h4>
+<p>台灣的高溫潮濕環境，尤其要注意以下幾種問題。</p>
+<p><strong>1. 根腐病、莖腐病</strong></p>
+<p>症狀：莖部變軟、發黑、出現水浸狀斑塊或異味。</p>
+<p>處理：立即停止澆水，檢查根部。若腐爛已向上蔓延，需切除健康部分並重新晾乾扦插。</p>
+<p><strong>2. 粉介殼蟲</strong></p>
+<p>症狀：刺座及莖部出現白色棉絮狀物。</p>
+<p>處理：隔離植株，使用棉棒清除蟲體，必要時使用標示適用於觀賞植物的防治藥劑。</p>
+<p><strong>3. 紅蜘蛛</strong></p>
+<p>症狀：表面出現細小斑點、褪色，嚴重時有細絲。</p>
+<p>處理：隔離並檢查莖部，確認蟲害後使用適當的殺蟎劑。</p>
+<p><strong>4. 日燒傷</strong></p>
+<p>症狀：原本藍綠色的表面出現黃白色或褐色乾燥斑塊。</p>
+<p>處理：移至明亮但有遮陰的位置，之後逐漸重新適應陽光。</p>
+<p>特別提醒：龍神木表面原本的白色蠟粉不是病害，也不應誤認為粉介殼蟲。粉介殼蟲通常呈現棉絮狀聚集，仔細觀察可見蟲體。</p>
+<h4><strong>十、龍神木一年四季的照顧行事曆</strong></h4>
+<p>這是在台灣家庭環境採用的管理方式。</p>
+<table>
+<thead>
+<tr>
+<th>月份</th>
+<th>栽培工作</th>
+<th>管理重點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1～2月</td>
+<td>減少澆水</td>
+<td>防寒、保持乾燥</td>
+</tr>
+<tr>
+<td>3月</td>
+<td>恢復正常照顧</td>
+<td>增加日照</td>
+</tr>
+<tr>
+<td>4月</td>
+<td>換盆、施肥</td>
+<td>根系開始活躍</td>
+</tr>
+<tr>
+<td>5月</td>
+<td>正常生長管理</td>
+<td>逐漸增加水分</td>
+</tr>
+<tr>
+<td>6月</td>
+<td>注意梅雨</td>
+<td>避免長期淋雨</td>
+</tr>
+<tr>
+<td>7～8月</td>
+<td>高溫管理</td>
+<td>通風、適度遮陰</td>
+</tr>
+<tr>
+<td>9月</td>
+<td>恢復生長</td>
+<td>適度補水、施肥</td>
+</tr>
+<tr>
+<td>10月</td>
+<td>生長與整理</td>
+<td>保持良好日照</td>
+</tr>
+<tr>
+<td>11月</td>
+<td>減少施肥</td>
+<td>觀察氣溫變化</td>
+</tr>
+<tr>
+<td>12月</td>
+<td>越冬管理</td>
+<td>減少澆水</td>
+</tr>
+</tbody>
+</table>
+<p>這份行事曆是方便家庭管理的參考，不是必須依月份執行的固定工作表。台灣南北氣候與當年雨量差異很大，應以實際溫度、降雨和介質乾燥程度調整。</p>
+<h4><strong>十一、如何培養出漂亮的龍神木？</strong></h4>
+<p>如果目標不是單純讓它存活，而是希望培育出莖體粗壯、顏色漂亮、姿態挺拔的成熟植株，採取以下策略。</p>
+<h4><strong>1. 追求莖體粗壯</strong></h4>
+<ul>
+<li>使用大小適當的盆器。</li>
+<li>保持根系健康。</li>
+<li>生長期提供充足日照。</li>
+<li>水分供應穩定，不要長期乾旱。</li>
+<li>適量補充肥料。</li>
+</ul>
+<h4><strong>2. 保持漂亮的藍綠色</strong></h4>
+<ul>
+<li>保留自然蠟粉。</li>
+<li>避免用手觸摸莖體。</li>
+<li>提供適度陽光。</li>
+<li>不要過度施氮肥。</li>
+<li>避免長期潮濕及通風不良。</li>
+</ul>
+<h4><strong>3. 培養挺拔的柱狀外型</strong></h4>
+<ul>
+<li>定期轉動盆器，避免植株單側受光。</li>
+<li>提供充足光照，避免徒長。</li>
+<li>不要過早剪除側芽。</li>
+<li>植株過高時使用穩固盆器。</li>
+<li>必要時用支柱輔助固定。</li>
+</ul>
+<h4><strong>十二、推薦的家庭栽培配置</strong></h4>
+<p>如果在台灣的陽台或頂樓種植，推薦這一套配置：</p>
+<p><strong>龍神木家庭栽培配置</strong></p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>位置</td>
+<td>戶外明亮、通風陽台</td>
+</tr>
+<tr>
+<td>日照</td>
+<td>每日約4～6小時起步</td>
+</tr>
+<tr>
+<td>盆器</td>
+<td>素燒陶盆、有排水孔</td>
+</tr>
+<tr>
+<td>介質</td>
+<td>無機顆粒70～80%</td>
+</tr>
+<tr>
+<td>澆水</td>
+<td>介質乾透後澆透</td>
+</tr>
+<tr>
+<td>施肥</td>
+<td>生長期低濃度液肥</td>
+</tr>
+<tr>
+<td>換盆</td>
+<td>約1～2年檢查一次</td>
+</tr>
+<tr>
+<td>雨季</td>
+<td>避免長期淋雨</td>
+</tr>
+<tr>
+<td>冬季</td>
+<td>減少澆水、防寒</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="仙人掌.html">Previous: 仙人掌</a></div>
+<div class="next"><a href="mp3.html">Next: mp3</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>

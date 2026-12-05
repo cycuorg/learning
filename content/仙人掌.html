@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>仙人掌</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Learning (學習)</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="大學.html">大學</a></li>
+<li><a href="胡適文存.html">胡適文存</a></li>
+<li><a href="練字.html">練字</a></li>
+<li><a href="Diatribe.html">Diatribe</a></li>
+<li><a href="Eulogy.html">Eulogy</a></li>
+<li><a href="提點.html">提點</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="植物繁殖.html">植物繁殖</a><ul class="dropdown">
+<li><a href="仙人掌.html">仙人掌</a></li>
+<li><a href="龍神木.html">龍神木</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="mp3.html">mp3</a><ul class="dropdown">
+<li><a href="Diatribe_mp3.html">Diatribe_mp3</a></li>
+<li><a href="Eulogy_mp3.html">Eulogy_mp3</a></li>
+</ul>
+</li>
+<li><a href="啟動.html">啟動</a></li>
+<li class="has-children"><a href="藍芽喇叭.html">藍芽喇叭</a><ul class="dropdown">
+<li class="has-children"><a href="主動喇叭.html">主動喇叭</a><ul class="dropdown">
+<li><a href="S3000MKII.html">S3000MKII</a></li>
+</ul>
+</li>
+<li><a href="擴音機.html">擴音機</a></li>
+<li class="has-children"><a href="D類擴音機.html">D類擴音機</a><ul class="dropdown">
+<li><a href="O-NOORUS.html">O-NOORUS</a></li>
+</ul>
+</li>
+<li><a href="喇叭.html">喇叭</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="Rust.html">Rust</a><ul class="dropdown">
+<li><a href="mp3 播放器.html">mp3 播放器</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>仙人掌</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="植物繁殖.html">Previous: 植物繁殖</a></div>
+<div class="next"><a href="龍神木.html">Next: 龍神木</a> &gt;&gt;</div>
+</nav>
+
+
+
+
+<p>仙人掌的繁殖方法與詳細操作步驟</p>
+<p>仙人掌的繁殖方式相當多元，常見的有 <strong>種子繁殖、扦插繁殖、分株繁殖、嫁接繁殖及組織培養</strong> 五種。</p>
+<p>不同方法適合的仙人掌種類、繁殖速度及操作難度都不相同。如果是一般家庭栽培，最推薦從扦插及分株開始；若想培育新品種或大量繁殖，則可以考慮種子繁殖。</p>
+<p>以下從繁殖原理、適用種類、材料準備、實際操作、養護管理及常見失敗原因，逐一詳細說明。</p>
+<h4>一、仙人掌五大繁殖方法比較</h4>
+<table>
+<thead>
+<tr>
+<th>繁殖方法</th>
+<th>難易度</th>
+<th>繁殖速度</th>
+<th>適合對象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>種子繁殖</td>
+<td>中等</td>
+<td>慢</td>
+<td>大量育苗、培育新品種</td>
+</tr>
+<tr>
+<td>扦插繁殖</td>
+<td>容易</td>
+<td>快</td>
+<td>柱狀、片狀及容易生根的種類</td>
+</tr>
+<tr>
+<td>分株繁殖</td>
+<td>容易</td>
+<td>快</td>
+<td>具有側芽、子球的種類</td>
+</tr>
+<tr>
+<td>嫁接繁殖</td>
+<td>較難</td>
+<td>中快</td>
+<td>生長緩慢、無法自行正常生長的種類</td>
+</tr>
+<tr>
+<td>組織培養</td>
+<td>困難</td>
+<td>可大量繁殖</td>
+<td>商業化、無菌大量繁殖</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4>二、種子繁殖法</h4>
+<h4>1. 繁殖原理</h4>
+<p>利用仙人掌開花授粉後形成的果實，取出成熟種子，經過播種、發芽及幼苗培育，逐漸長成成熟植株。</p>
+<p>這種方法最大的優點是可以一次取得大量幼苗，而且有機會培育出不同形態、刺色及外觀的個體。</p>
+<h4>2. 準備材料</h4>
+<ul>
+<li>成熟仙人掌種子。</li>
+<li>播種育苗盆或淺盆。</li>
+<li>細顆粒赤玉土。</li>
+<li>珍珠石或蛭石。</li>
+<li>細篩網。</li>
+<li>噴霧器。</li>
+<li>透明育苗盒或透明塑膠蓋。</li>
+<li>標籤及記號筆。</li>
+</ul>
+<h4>3. 詳細操作步驟</h4>
+<p><strong>步驟一：取得成熟種子</strong></p>
+<ol>
+<li>選擇已經成熟的仙人掌果實。</li>
+<li>將果實取下，剖開果皮。</li>
+<li>取出內部種子。</li>
+<li>用清水洗去果肉及黏液。</li>
+<li>將種子放在陰涼通風處晾乾。</li>
+<li>記錄品種及採收日期。</li>
+</ol>
+<p>注意：未成熟的種子可能發芽率較低，果肉殘留也容易造成發霉。</p>
+<p><strong>步驟二：準備播種介質</strong></p>
+<p>建議使用疏鬆、乾淨、排水良好的細顆粒介質。</p>
+<p>參考比例：</p>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>細赤玉土</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>珍珠石</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>蛭石</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>細顆粒泥炭土</td>
+<td>10%</td>
+</tr>
+</tbody>
+</table>
+<p>將介質混合均勻後放入育苗盆，表面稍微整平。</p>
+<p><strong>步驟三：播種</strong></p>
+<ol>
+<li>將介質充分潤濕。</li>
+<li>把種子均勻撒在土壤表面。</li>
+<li>小型仙人掌種子通常不需要覆土。</li>
+<li>稍微輕壓，使種子與介質接觸。</li>
+<li>將育苗盆放進透明育苗盒。</li>
+<li>蓋上透明蓋，維持適當濕度。</li>
+</ol>
+<p><strong>步驟四：發芽管理</strong></p>
+<ul>
+<li>溫度：大約20～30°C。</li>
+<li>光照：明亮散射光，避免強烈直射陽光。</li>
+<li>濕度：維持介質濕潤，但不能積水。</li>
+<li>通風：適時開蓋換氣，避免長期悶濕。</li>
+<li>發芽時間：依品種不同，可能數天至數週，部分種類更久。</li>
+</ul>
+<p><strong>步驟五：幼苗培育</strong></p>
+<p>當種子發芽後，會先出現非常細小的綠色幼苗。</p>
+<p>此時應注意：</p>
+<ol>
+<li>不要急著移植。</li>
+<li>保持穩定的濕度。</li>
+<li>避免陽光直接照射幼苗。</li>
+<li>逐漸增加通風時間。</li>
+<li>待幼苗長到適當大小、根系較穩定後，再分盆。</li>
+</ol>
+<p>通常可在幼苗長到約0.5～1公分，且具備一定根系後，視生長狀況進行移植。</p>
+<p><strong>種子繁殖的優缺點</strong></p>
+<ul>
+<li>優點：一次可繁殖大量植株，適合培育新品種。</li>
+<li>缺點：生長速度慢，幼苗管理較細緻，容易受到黴菌影響。</li>
+</ul>
+<hr>
+<h4>三、扦插繁殖法（最推薦的家庭繁殖方式）</h4>
+<h4>1. 繁殖原理</h4>
+<p>利用仙人掌的莖部或枝條，從母株切取一段健康組織，讓切口形成癒合組織（Callus），再促使切口附近長出新根，形成獨立植株。</p>
+<p>這種方法屬於無性繁殖，新植株通常能保留母株的主要遺傳特徵。</p>
+<h4>2. 適合扦插的仙人掌種類</h4>
+<ul>
+<li>柱狀仙人掌：量天尺、三角柱、部分天輪柱。</li>
+<li>球狀仙人掌：部分麗蛇丸、仙人球類的側芽。</li>
+<li>片狀仙人掌：仙人掌屬（Opuntia），例如兔耳掌。</li>
+<li>森林型仙人掌：蟹爪蘭、令箭荷花等，可用莖節或枝條繁殖，但介質與水分管理略有不同。</li>
+</ul>
+<h4>3. 準備材料</h4>
+<ul>
+<li>健康母株。</li>
+<li>消毒過的鋒利刀具。</li>
+<li>厚手套或夾子。</li>
+<li>75%酒精（用於刀具消毒）。</li>
+<li>乾燥托盤。</li>
+<li>赤玉土、浮石或珍珠石。</li>
+<li>有排水孔的花盆。</li>
+<li>標籤。</li>
+</ul>
+<h4>4. 詳細操作步驟</h4>
+<p><strong>步驟一：選擇母株</strong></p>
+<p>選擇健康、沒有病蟲害及腐爛現象的仙人掌。</p>
+<p>建議選擇：</p>
+<ul>
+<li>莖部飽滿。</li>
+<li>表皮沒有明顯病斑。</li>
+<li>沒有軟化或黑腐。</li>
+<li>生長狀況良好。</li>
+</ul>
+<p>避免使用剛發生腐爛、嚴重缺水或受到病蟲害侵襲的植株。</p>
+<p><strong>步驟二：切取插穗</strong></p>
+<ol>
+<li>先將刀具清潔消毒。</li>
+<li>選擇母株健康的莖段。</li>
+<li>使用鋒利刀具一次切斷，避免反覆鋸切造成組織受傷。</li>
+<li>柱狀仙人掌可從適當位置切取枝條。</li>
+<li>片狀仙人掌則從節點連接處分離。</li>
+<li>插穗長度依品種與植株大小調整，常見約10～20公分。</li>
+</ol>
+<p>注意：柱狀仙人掌切取時，母株切口可略呈斜面，降低傷口積水的機會。</p>
+<p><strong>步驟三：切口乾燥與癒合</strong></p>
+<p>這是扦插成功最重要的步驟之一。</p>
+<ol>
+<li>將切下的插穗放在乾燥、陰涼、通風的地方。</li>
+<li>避免陽光直射。</li>
+<li>不要立即插入濕土。</li>
+<li>等待切口表面逐漸乾燥。</li>
+<li>確認切口形成乾燥、堅硬的癒合層後，才進行種植。</li>
+</ol>
+<p>一般小型插穗可能需要數天至一週；較粗大的柱狀插穗可能需要數週，甚至更久。</p>
+<p>判斷標準不是固定天數，而是切口已經充分乾燥、沒有濕軟或滲液現象。這樣可以降低細菌感染及腐爛風險。</p>
+<p><strong>步驟四：準備扦插介質</strong></p>
+<p>建議配製以下介質：</p>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>比例</th>
+<th>主要功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浮石</td>
+<td>40%</td>
+<td>增加排水及透氣</td>
+</tr>
+<tr>
+<td>赤玉土</td>
+<td>30%</td>
+<td>提供支撐</td>
+</tr>
+<tr>
+<td>珍珠石</td>
+<td>20%</td>
+<td>增加孔隙</td>
+</tr>
+<tr>
+<td>泥炭土或椰纖</td>
+<td>10%</td>
+<td>保留少量水分</td>
+</tr>
+</tbody>
+</table>
+<p>將材料充分混合，裝入具有排水孔的花盆。</p>
+<p><strong>步驟五：進行扦插</strong></p>
+<ol>
+<li>在介質中央挖出適當深度的小洞。</li>
+<li>將插穗癒合端朝下。</li>
+<li>插入約插穗長度的1/3左右，視植株大小調整。</li>
+<li>輕輕壓實周圍介質。</li>
+<li>如果插穗較高，可用支架固定。</li>
+<li>保持植株直立，不要讓切口受到碰撞。</li>
+</ol>
+<p>注意：不要把插穗埋得太深，以免莖部長期接觸潮濕介質而腐爛。</p>
+<p><strong>步驟六：發根管理</strong></p>
+<p>這個階段要特別控制水分。</p>
+<ul>
+<li>光照：明亮散射光。</li>
+<li>溫度：以溫暖穩定的環境為佳。</li>
+<li>通風：保持空氣流通。</li>
+<li>水分：初期避免大量澆水。</li>
+<li>介質：保持偏乾至微乾，避免持續潮濕。</li>
+</ul>
+<p>等到插穗已經發根，並且有穩定生長跡象後，再逐漸恢復正常澆水。</p>
+<p><strong>步驟七：確認生根</strong></p>
+<p>可觀察以下現象：</p>
+<ul>
+<li>插穗不再容易晃動。</li>
+<li>頂端出現新的生長。</li>
+<li>莖部維持飽滿。</li>
+<li>有新根從盆底排水孔或植株基部附近出現。</li>
+</ul>
+<p>一般約4～6週可能開始發根，但會因種類、環境及插穗大小而有很大差異，有些種類需要數個月。</p>
+<hr>
+<h4>四、分株繁殖法</h4>
+<h4>1. 繁殖原理</h4>
+<p>部分仙人掌會在母株周圍或莖部產生側芽、子球或小植株。</p>
+<p>這些側芽長大後，可以從母株分離，經過適當乾燥及栽培，就能成為獨立植株。</p>
+<h4>2. 適合分株的種類</h4>
+<ul>
+<li>子球仙人掌。</li>
+<li>多頭仙人掌。</li>
+<li>麗蛇丸類。</li>
+<li>部分乳突球屬。</li>
+<li>部分裸萼球屬。</li>
+<li>群生型仙人掌。</li>
+</ul>
+<h4>3. 詳細操作步驟</h4>
+<p><strong>步驟一：選擇適合分株的子球</strong></p>
+<p>選擇已經長到一定大小的側芽。</p>
+<p>建議：</p>
+<ul>
+<li>子球外觀飽滿。</li>
+<li>沒有腐爛。</li>
+<li>已經有一定生長能力。</li>
+<li>如果已經長出自己的根系，更適合分離。</li>
+</ul>
+<p>不要太早摘除非常細小的子球，因為其儲存養分有限。</p>
+<p><strong>步驟二：取出母株</strong></p>
+<ol>
+<li>暫停澆水，讓介質稍微乾燥。</li>
+<li>小心將母株從花盆取出。</li>
+<li>輕輕清除根部周圍的土壤。</li>
+<li>找出子球與母株的連接位置。</li>
+</ol>
+<p><strong>步驟三：分離子球</strong></p>
+<ol>
+<li>如果子球容易分離，可以輕輕旋轉取下。</li>
+<li>如果連接緊密，使用消毒過的刀具切開。</li>
+<li>盡量保留子球基部組織。</li>
+<li>如果有根系，盡可能保留完整健康的根。</li>
+<li>檢查傷口，避免留下破損或腐爛組織。</li>
+</ol>
+<p><strong>步驟四：傷口乾燥</strong></p>
+<p>將分離後的子球放在通風、陰涼處，讓傷口乾燥。</p>
+<p>有根系的子球，如果分離時沒有造成明顯傷口，可以在適當處理後直接上盆；若有較大的傷口，則應先等待癒合。</p>
+<p><strong>步驟五：重新種植</strong></p>
+<ol>
+<li>準備有排水孔的小花盆。</li>
+<li>加入排水良好的仙人掌介質。</li>
+<li>將子球放在盆中央。</li>
+<li>根部自然舒展，不要硬塞。</li>
+<li>填入介質並輕輕固定。</li>
+<li>暫時放在明亮散射光環境。</li>
+</ol>
+<p><strong>步驟六：後續管理</strong></p>
+<ul>
+<li>初期不要大量澆水。</li>
+<li>等待根系恢復及植株穩定。</li>
+<li>逐步增加光照。</li>
+<li>後續依介質乾燥程度澆水。</li>
+</ul>
+<p>分株最大的優點是新植株已經具有母株的成熟組織，通常比種子繁殖更快進入生長階段。</p>
+<hr>
+<h4>五、嫁接繁殖法</h4>
+<h4>1. 繁殖原理</h4>
+<p>嫁接是將一株仙人掌的上部接穗，接合到另一株具有根系的砧木上，使兩者癒合並共同生長。</p>
+<p>主要用途包括：</p>
+<ul>
+<li>幫助生長較慢的仙人掌加快生長。</li>
+<li>繁殖缺乏葉綠素、無法獨立正常生長的品種。</li>
+<li>保存珍貴或特殊品種。</li>
+<li>增加繁殖效率。</li>
+</ul>
+<h4>2. 常見嫁接組合</h4>
+<table>
+<thead>
+<tr>
+<th>接穗</th>
+<th>砧木</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>紅色緋牡丹</td>
+<td>三角柱</td>
+</tr>
+<tr>
+<td>黃色緋牡丹</td>
+<td>三角柱</td>
+</tr>
+<tr>
+<td>裸萼球類</td>
+<td>三角柱</td>
+</tr>
+<tr>
+<td>部分珍稀球形仙人掌</td>
+<td>健康生長中的仙人掌砧木</td>
+</tr>
+</tbody>
+</table>
+<h4>3. 詳細操作步驟</h4>
+<p><strong>步驟一：選擇砧木</strong></p>
+<p>砧木必須健康、根系良好，而且正在生長。</p>
+<p>常見砧木包括三角柱及其他適合嫁接的仙人掌種類。</p>
+<p><strong>步驟二：選擇接穗</strong></p>
+<p>選擇健康、沒有腐爛及病蟲害的接穗。</p>
+<p>接穗底部應保持乾淨，避免受到泥土或污染物影響。</p>
+<p><strong>步驟三：準備切口</strong></p>
+<ol>
+<li>將刀具消毒。</li>
+<li>將砧木頂端切平。</li>
+<li>將接穗基部切平。</li>
+<li>切面應平整，避免組織破碎。</li>
+<li>切面應保持新鮮，避免長時間暴露乾燥。</li>
+</ol>
+<p><strong>步驟四：對準形成層</strong></p>
+<p>這是嫁接最重要的技術。</p>
+<p>將接穗放在砧木切面上，讓兩者的維管束環至少部分重疊。</p>
+<p>仙人掌的維管束負責水分及養分運輸，必須有適當的組織接觸，才能提高癒合機會。</p>
+<p><strong>步驟五：固定接穗</strong></p>
+<p>使用適當的嫁接固定帶或橡皮筋，讓接穗與砧木保持緊密接觸。</p>
+<p>注意不能固定得太緊，以免壓傷植株。</p>
+<p><strong>步驟六：癒合管理</strong></p>
+<ul>
+<li>放置於明亮散射光環境。</li>
+<li>避免陽光直接曝曬。</li>
+<li>避免淋雨及傷口碰水。</li>
+<li>保持環境通風。</li>
+<li>暫時避免施肥及大量澆水。</li>
+</ul>
+<p>待接合處穩定癒合後，逐漸恢復正常養護。</p>
+<p>嫁接成功後，接穗會逐漸保持飽滿，並出現新的生長。</p>
+<hr>
+<h4>六、組織培養繁殖法</h4>
+<h4>1. 繁殖原理</h4>
+<p>組織培養是利用仙人掌的莖尖、側芽或其他植物組織，在無菌環境中，透過適當的培養基及植物生長調節物質，使細胞分裂、分化，進而形成新的植株。</p>
+<h4>2. 基本操作流程</h4>
+<ol>
+<li>選取健康的母株。</li>
+<li>取得適當的植物組織。</li>
+<li>進行外植體表面消毒。</li>
+<li>將組織接種到無菌培養基。</li>
+<li>調整培養條件，誘導芽體形成。</li>
+<li>將形成的芽體轉移至增殖培養基。</li>
+<li>誘導芽體發根。</li>
+<li>將完整小苗移出培養瓶。</li>
+<li>進行馴化，逐步適應一般空氣濕度。</li>
+<li>移植至一般栽培介質。</li>
+</ol>
+<h4>3. 優缺點</h4>
+<ul>
+<li>優點：可以在有限空間大量繁殖。</li>
+<li>優點：有機會取得大量相同遺傳特性的植株。</li>
+<li>優點：適合珍貴品種的保存及商業化生產。</li>
+<li>缺點：需要無菌操作環境。</li>
+<li>缺點：培養基配方及植物生長調節劑需要依種類調整。</li>
+<li>缺點：容易受到微生物污染。</li>
+</ul>
+<p>此方法較適合專業育苗場、研究單位或具備無菌操作設備的栽培者。</p>
+<hr>
+<h4>七、仙人掌繁殖後的養護管理</h4>
+<p>不論使用哪種繁殖方式，繁殖成功後都需要適當管理。尤其在台灣氣候下，夏季高溫潮濕、梅雨季及冬季低溫，都可能影響仙人掌的發根及存活。</p>
+<h4>1. 溫度管理</h4>
+<table>
+<thead>
+<tr>
+<th>生長階段</th>
+<th>建議環境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>種子發芽</td>
+<td>約20～30°C</td>
+</tr>
+<tr>
+<td>扦插發根</td>
+<td>溫暖且穩定</td>
+</tr>
+<tr>
+<td>分株恢復</td>
+<td>避免低溫及高濕</td>
+</tr>
+<tr>
+<td>幼苗生長</td>
+<td>約20～30°C較適宜</td>
+</tr>
+<tr>
+<td>成株養護</td>
+<td>依品種調整</td>
+</tr>
+</tbody>
+</table>
+<p>仙人掌通常在溫暖、生長活躍的季節繁殖較容易成功。實際適合溫度仍需依種類調整。</p>
+<h4>2. 光照管理</h4>
+<p>不同生長階段需要不同的光照：</p>
+<ul>
+<li>種子發芽：明亮散射光。</li>
+<li>幼苗期：避免強烈陽光直射。</li>
+<li>扦插期：明亮通風環境。</li>
+<li>發根後：逐漸增加日照。</li>
+<li>成株期：依品種需求給予適當日照。</li>
+</ul>
+<p>特別注意：剛從室內移至戶外的仙人掌，不宜突然接受強烈日照，否則容易曬傷。</p>
+<h4>3. 水分管理</h4>
+<p>水分是仙人掌繁殖成敗的重要因素。</p>
+<table>
+<thead>
+<tr>
+<th>生長階段</th>
+<th>水分管理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>種子發芽</td>
+<td>保持介質濕潤但不積水</td>
+</tr>
+<tr>
+<td>切口癒合</td>
+<td>保持乾燥</td>
+</tr>
+<tr>
+<td>扦插初期</td>
+<td>避免大量澆水</td>
+</tr>
+<tr>
+<td>發根階段</td>
+<td>少量控制水分</td>
+</tr>
+<tr>
+<td>根系建立後</td>
+<td>介質乾燥後再充分澆水</td>
+</tr>
+<tr>
+<td>成株期</td>
+<td>依季節、品種及介質調整</td>
+</tr>
+</tbody>
+</table>
+<p>最重要的原則是：</p>
+<p><strong>寧可讓仙人掌稍微乾燥，也不要讓切口及根部長期處於潮濕狀態。</strong></p>
+<h4>4. 介質管理</h4>
+<p>建議使用具有良好排水性及透氣性的材料：</p>
+<ul>
+<li>浮石：增加通氣及排水。</li>
+<li>珍珠石：增加介質孔隙。</li>
+<li>赤玉土：提供支撐及一定保水性。</li>
+<li>火山石：增加排水及穩定性。</li>
+<li>泥炭土：提供適度保水性。</li>
+</ul>
+<p>介質配方並非固定，應依仙人掌種類、花盆大小、通風及環境濕度調整。</p>
+<hr>
+<h4>八、仙人掌繁殖常見失敗原因與解決方法</h4>
+<table>
+<thead>
+<tr>
+<th>常見問題</th>
+<th>可能原因</th>
+<th>解決方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>插穗基部腐爛</td>
+<td>切口未乾燥就種植</td>
+<td>重新處理健康組織，充分癒合</td>
+</tr>
+<tr>
+<td>插穗長期不發根</td>
+<td>溫度太低、植株休眠</td>
+<td>選擇適當生長季節繁殖</td>
+</tr>
+<tr>
+<td>子球萎縮</td>
+<td>根系尚未建立</td>
+<td>避免強光及過度乾燥</td>
+</tr>
+<tr>
+<td>種子不發芽</td>
+<td>種子品質不佳或環境不適</td>
+<td>檢查種子及播種條件</td>
+</tr>
+<tr>
+<td>幼苗發霉</td>
+<td>濕度過高、通風不足</td>
+<td>改善通風及衛生</td>
+</tr>
+<tr>
+<td>植株徒長</td>
+<td>光照不足</td>
+<td>逐漸增加光照</td>
+</tr>
+<tr>
+<td>嫁接失敗</td>
+<td>維管束接合不良</td>
+<td>改善切面及對位技術</td>
+</tr>
+<tr>
+<td>根部腐爛</td>
+<td>長期積水、介質不透氣</td>
+<td>改善排水及澆水頻率</td>
+</tr>
+</tbody>
+</table>
+<h4>特別注意：仙人掌腐爛的處理</h4>
+<p>如果發現植株基部出現黑褐色、軟化、滲水或異味，可能已經發生腐爛。</p>
+<p>建議：</p>
+<ol>
+<li>立即與其他健康植株隔離。</li>
+<li>停止澆水。</li>
+<li>使用消毒刀具檢查腐爛範圍。</li>
+<li>若有健康組織可保留，可切除腐爛部分。</li>
+<li>重新讓切口充分乾燥癒合。</li>
+<li>使用乾淨介質重新繁殖。</li>
+</ol>
+<p>如果腐爛已經延伸至整株，則不一定能夠挽救。</p>
+<hr>
+<h4>九、不同仙人掌種類適合的繁殖方式</h4>
+<p>這部分很重要，因為並不是所有仙人掌都適合使用同一種方法。</p>
+<pre><code>  例如量天尺、天輪柱。
+
+  推薦：扦插繁殖。
+
+  原因：莖段容易形成新根，操作相對簡單。</code></pre>
+<pre><code>  例如乳突球屬部分種類。
+
+  推薦：分株繁殖。
+
+  原因：容易產生子球，可分離培育。</code></pre>
+<pre><code>  例如兔耳掌、仙人掌屬。
+
+  推薦：片狀莖節扦插。
+
+  原因：成熟莖片能夠形成新的根系。</code></pre>
+<pre><code>  例如星球屬、部分金琥。
+
+  推薦：種子繁殖。
+
+  原因：許多種類不容易自然產生側芽。</code></pre>
+<pre><code>  例如紅色、黃色緋牡丹。
+
+  推薦：嫁接繁殖。
+
+  原因：缺乏足夠葉綠素的個體通常無法獨立正常生長。
+
+</code></pre>
+<h4>十、實際繁殖時程規劃</h4>
+<p>以下提供一個適合一般家庭操作的扦插繁殖參考時程。實際時間會因品種及環境而有所差異。</p>
+<pre><code>選擇健康母株，準備刀具，切取適當插穗。
+</code></pre>
+<p>第2～14天：傷口乾燥</p>
+<pre><code>放置於陰涼通風處，等待切口形成完整癒合層。粗大插穗需要更長時間。
+</code></pre>
+<p>第2～3週：上盆</p>
+<pre><code>使用排水良好的介質，將插穗固定。
+</code></pre>
+<p>第3～6週：發根觀察</p>
+<pre><code>保持環境穩定，觀察插穗是否逐漸固定及恢復飽滿。
+</code></pre>
+<p>第6～8週以後：恢復正常管理</p>
+<pre><code>確認根系建立後，逐步增加日照及正常澆水。
+</code></pre>
+<p>後續2～6個月：生長培育</p>
+<pre><code>依植株生長狀況換盆、施肥及調整光照。</code></pre>
+<h4>十一、繁殖方法總結與建議</h4>
+<table>
+<thead>
+<tr>
+<th>你的目的</th>
+<th>建議方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>想快速增加植株數量</td>
+<td>扦插</td>
+</tr>
+<tr>
+<td>母株已經長出很多小球</td>
+<td>分株</td>
+</tr>
+<tr>
+<td>想從零開始培育</td>
+<td>種子</td>
+</tr>
+<tr>
+<td>想繁殖特殊彩色仙人掌</td>
+<td>嫁接</td>
+</tr>
+<tr>
+<td>想大量商業化生產</td>
+<td>組織培養</td>
+</tr>
+</tbody>
+</table>
+<p>如果是第一次進行仙人掌繁殖，可以先選擇扦插及分株。這兩種方式比較容易觀察繁殖過程，也方便累積栽培經驗。</p>
+<hr>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="植物繁殖.html">Previous: 植物繁殖</a></div>
+<div class="next"><a href="龍神木.html">Next: 龍神木</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
