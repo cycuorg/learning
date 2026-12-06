@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>老子義疏註</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Learning (學習)</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="大學.html">大學</a></li>
+<li><a href="胡適文存.html">胡適文存</a></li>
+<li><a href="練字.html">練字</a></li>
+<li><a href="Diatribe.html">Diatribe</a></li>
+<li><a href="Eulogy.html">Eulogy</a></li>
+<li><a href="提點.html">提點</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="道德經.html">道德經</a><ul class="dropdown">
+<li><a href="老子義疏註.html">老子義疏註</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="植物繁殖.html">植物繁殖</a><ul class="dropdown">
+<li><a href="仙人掌.html">仙人掌</a></li>
+<li><a href="龍神木.html">龍神木</a></li>
+<li><a href="綠蘿.html">綠蘿</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="mp3.html">mp3</a><ul class="dropdown">
+<li><a href="Diatribe_mp3.html">Diatribe_mp3</a></li>
+<li><a href="Eulogy_mp3.html">Eulogy_mp3</a></li>
+</ul>
+</li>
+<li><a href="啟動.html">啟動</a></li>
+<li class="has-children"><a href="藍芽喇叭.html">藍芽喇叭</a><ul class="dropdown">
+<li class="has-children"><a href="主動喇叭.html">主動喇叭</a><ul class="dropdown">
+<li><a href="S3000MKII.html">S3000MKII</a></li>
+</ul>
+</li>
+<li><a href="擴音機.html">擴音機</a></li>
+<li class="has-children"><a href="D類擴音機.html">D類擴音機</a><ul class="dropdown">
+<li><a href="O-NOORUS.html">O-NOORUS</a></li>
+</ul>
+</li>
+<li><a href="喇叭.html">喇叭</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="Rust.html">Rust</a><ul class="dropdown">
+<li><a href="mp3 播放器.html">mp3 播放器</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>老子義疏註</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="道德經.html">Previous: 道德經</a></div>
+<div class="next"><a href="植物繁殖.html">Next: 植物繁殖</a> &gt;&gt;</div>
+</nav>
+
+<p><a href="https://github.com/hiroi-sora/Umi-OCR">Umi-OCR</a> 辨識結果: <a href="./../downloads/老子義疏註.txt">老子義疏註.txt</a></p>
+<h4><strong>吳靜宇《<a href="https://taolibrary.com/category/category73/c73002.htm">老子義疏註</a>》深度評析：是否真正符合老子原意？</strong></h4>
+<p>要評論吳靜宇所著的《老子義疏註》，不能只看它是否把《道德經》解釋得通順，也不能只看它是否具有勸人向善、修身養性、改善社會風氣的作用。</p>
+<p>真正值得研究的問題是：</p>
+<p><strong>吳靜宇所理解的老子，究竟是春秋末期思想史上那位以「道」、「自然」、「無為」、「反者道之動」建立獨特哲學體系的老子，還是經過儒家、佛家、道教及作者個人道德觀念重新詮釋後的一位老子？</strong></p>
+<p>這兩者有相當重要的區別。</p>
+<p>在此採取比較哲學與歷史文獻研究的方式，分別考察：</p>
+<ol>
+<li>吳靜宇的思想立場及其註釋方法。</li>
+<li>他對「道」與「德」的本體論解釋是否準確。</li>
+<li>他對「無為」、「自然」、「無欲」的解釋是否符合原文。</li>
+<li>他是否將儒家的性善論及佛教思想融入老子哲學。</li>
+<li>他對政治、社會、人生與宇宙的解釋是否符合《道德經》的整體思想。</li>
+<li>與王弼、河上公及現代國際學術研究的觀點比較。</li>
+<li>最後判斷這本書的學術價值、思想價值，以及哪些地方不宜直接視為老子的原意。</li>
+</ol>
+<p>先提出一個初步判斷：</p>
+<p><strong>《老子義疏註》是一部具有鮮明個人哲學立場的現代老子思想詮釋著作，其修身與道德實踐的部分有不少值得參考之處；但在「道」的本體論、人性論及儒佛會通方面，存在相當明顯的重新詮釋，不能直接等同於老子原始思想。</strong></p>
+<p>這個區別，是以下評論的核心。</p>
+<h4><strong>一、首先理解吳靜宇撰寫這本書的真正目的</strong></h4>
+<p>從所提供的完整著作前言、序言及作者自序，可以看出吳靜宇並不是單純從文字學、版本學或古代思想史的角度研究《道德經》。</p>
+<p>他有非常明確的寫作目的：希望透過老子思想，糾正現代社會的道德問題，恢復人類原本的良知，並且藉由減少物質欲望、追求精神生活，改善個人及社會的生存狀態。</p>
+<p>這個立場在書中幾處表現得非常清楚。</p>
+<h4><strong>1. 作者對現代文明的基本批判</strong></h4>
+<p>吳靜宇在自序中提出兩項現代社會的主要問題：</p>
+<ul>
+<li>過度相信物質文明可以解決人類的一切問題。</li>
+<li>思想盲目追求新奇，逐漸拋棄傳統文化與道德觀念。</li>
+</ul>
+<p>該書認為物質文明雖然提高生活水準，卻也造成資源競爭、戰爭、貪欲及人心敗壞。</p>
+<p>因此，他希望透過《道德經》重新建立人類的精神生活。</p>
+<p>這個出發點與老子的若干思想確實非常接近，尤其是：</p>
+<ul>
+<li>知足不辱。</li>
+<li>知止不殆。</li>
+<li>五色令人目盲。</li>
+<li>不見可欲，使民心不亂。</li>
+<li>為無為，則無不治。</li>
+</ul>
+<p>但是必須注意：</p>
+<p><strong>老子對文明、欲望及人為制度的批判，不完全等同於主張回到傳統道德社會。</strong></p>
+<p>老子甚至對傳統社會所推崇的仁義、聖智、禮制提出相當尖銳的質疑。</p>
+<p>吳靜宇則比較傾向於利用老子恢復傳統倫理、道德及良知。</p>
+<p>這是兩者第一個重要的思想差異。</p>
+<h4><strong>2. 作者自己其實已經透露了詮釋上的問題</strong></h4>
+<p>書中有一段非常值得重視的說明：</p>
+<p>作者表示，他為了讓經文通順，採用了河上公本與王弼本混合的方式，不拘泥於一家。</p>
+<p>他也明白指出，各章章名是自己按照章義添加的，圖表亦為自己所作，並非原本所有。</p>
+<p>因此必須區分三件事：</p>
+<ol>
+<li>老子原始經文。</li>
+<li>歷代注家的思想。</li>
+<li>吳靜宇自己的哲學推論。</li>
+</ol>
+<p>這本書的優點是試圖建立一個完整、前後貫通的老子哲學體系；問題也恰恰出在這裡：當作者認為某一種解釋必須成立，才能讓整部書形成完整體系時，便可能把原文沒有明確表達的思想加入其中。</p>
+<p>尤其是作者對道、德、人性及三教關係的解釋。</p>
+<h4><strong>二、最重要的問題：吳靜宇所解釋的「道」，是否就是老子的「道」？</strong></h4>
+<p>這是整本書最值得深入檢驗的部分。</p>
+<h4><strong>1. 吳靜宇對「道」的定義</strong></h4>
+<p>在《經名解》及第一章的解釋中，吳靜宇提出一套非常明確的本體論。</p>
+<p>他認為：</p>
+<ul>
+<li>道是宇宙萬象的本體。</li>
+<li>道是萬物產生的根源。</li>
+<li>道是萬物背後的最高主宰。</li>
+<li>道在天地間表現為天理。</li>
+<li>道在人身上表現為人性。</li>
+<li>道的本質是善。</li>
+<li>德則是道在宇宙與人類行為上的表現。</li>
+</ul>
+<p>書中甚至將其歸納為：</p>
+<table>
+<thead>
+<tr>
+<th>層次</th>
+<th>吳靜宇的解釋</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宇宙萬象</td>
+<td>道是本體</td>
+</tr>
+<tr>
+<td>天地萬物</td>
+<td>道表現為天理</td>
+</tr>
+<tr>
+<td>人類生命</td>
+<td>道表現為人性</td>
+</tr>
+<tr>
+<td>人類行為</td>
+<td>德是道的功能表現</td>
+</tr>
+</tbody>
+</table>
+<p>他更使用「無極真理」、「宇宙大主宰」及「上帝為大道之靈」等觀念來解釋道。</p>
+<p>這套解釋在他的思想體系裡是相當完整的。</p>
+<p>但這裡出現了一個關鍵問題。</p>
+<h4><strong>2. 老子的道，究竟是一個最高主宰，還是一種超越有形存在的根源？</strong></h4>
+<p>《道德經》第一章：</p>
+<blockquote>
+<p>道可道，非常道。名可名，非常名。</p>
+<p>無名天地之始；有名萬物之母。</p>
+</blockquote>
+<p>第二十五章：</p>
+<blockquote>
+<p>有物混成，先天地生。</p>
+<p>吾不知其名，字之曰道，強為之名曰大。</p>
+<p>人法地，地法天，天法道，道法自然。</p>
+</blockquote>
+<p>第四十二章：</p>
+<blockquote>
+<p>道生一，一生二，二生三，三生萬物。</p>
+</blockquote>
+<p>這幾段確實支持一種宇宙本源論。</p>
+<p>因此，不能說吳靜宇將道解釋為宇宙本體就是錯誤的。</p>
+<p>事實上，國際老子哲學研究中，確實存在兩條重要的解釋路線：</p>
+<ul>
+<li><strong>宇宙生成論（Cosmological Interpretation）：</strong> 道是萬物的根源，具有生成與涵養萬物的功能。</li>
+<li><strong>本體論（Ontological Interpretation）：</strong> 道不能被理解為一個有形的東西，而是萬有得以成立的根本條件，尤其涉及「無」的哲學意義。</li>
+</ul>
+<p>史丹佛哲學百科全書對這兩種解釋都給予相當程度的學術承認。</p>
+<p>但是，吳靜宇的解釋更進一步。</p>
+<p>他不僅把道視為宇宙本體，還把它解釋為一個具有善良本質、主宰萬物、與人類良知相通的最高實體。</p>
+<p>這就超出了經文本身能夠直接證明的範圍。</p>
+<h4><strong>3. 「道」不宜直接等同於上帝或最高人格主宰</strong></h4>
+<p>這是本書第一個值得修正的地方。</p>
+<p>老子說：</p>
+<blockquote>
+<p>道常無為而無不為。</p>
+</blockquote>
+<p>這個「無為而無不為」，並不是說有一位最高主宰在背後安排一切。</p>
+<p>它更接近於：</p>
+<p>宇宙萬物按照其自身的條件與規律發生、變化、生成，不需要一個外在意志不斷干預。</p>
+<p>老子第二十五章特別說：</p>
+<blockquote>
+<p>道法自然。</p>
+</blockquote>
+<p>這句話的哲學深度在於，道並不是依照另一個更高的命令者行事，而是以自身如此的方式運行。</p>
+<p>如果把道直接解釋為一個具有意志、道德判斷及主宰能力的最高存在，就容易把老子的自然哲學轉變為一種接近有神論的宇宙觀。</p>
+<p>這不代表宗教性詮釋完全不能成立，而是必須承認它是一種後來的哲學或宗教延伸。</p>
+<p><strong>因此：吳靜宇對道的宇宙本體解釋具有合理性，但將道定義為具有絕對善性與主宰性的實體，則不能視為已經證明的老子原意。</strong></p>
+<h4><strong>三、第二個重要問題：吳靜宇是否將孟子的「性善論」加入老子思想？</strong></h4>
+<p>這是全書最值得注意的詮釋問題之一。</p>
+<h4><strong>1. 吳靜宇的思想非常明確</strong></h4>
+<p>在書中的自序與《經名解》中，作者多次將老子的道與孟子的性善論聯繫起來。</p>
+<p>他的基本推論是：</p>
+<ol>
+<li>道是宇宙萬物的本體。</li>
+<li>人也是道所產生的生命。</li>
+<li>道的本質是善。</li>
+<li>人既然由道而生，便具有道的善性。</li>
+<li>因此，人本來具有善良的本性。</li>
+<li>人類之所以產生邪惡，是因為受到欲望、物質及外在環境的污染。</li>
+</ol>
+<p>這套理論在哲學上有其合理性，也具有相當積極的人生意義。</p>
+<p>但是，它與孟子的思想有非常密切的關係。</p>
+<p>孟子認為：</p>
+<blockquote>
+<p>人皆有不忍人之心。</p>
+</blockquote>
+<p>又提出：</p>
+<blockquote>
+<p>惻隱之心，仁之端也。</p>
+</blockquote>
+<p>孟子的性善論，是從人的道德心理及其先天道德傾向出發，論證人具有向善的可能性。</p>
+<p>吳靜宇則把這套人性論放進老子的道體論中。</p>
+<h4><strong>2. 老子真的主張人性本善嗎？</strong></h4>
+<p>這裡需要仔細閱讀《道德經》。</p>
+<p>老子並沒有像孟子一樣，明確提出「人性本善」的命題。</p>
+<p>相反地，他使用的概念是：</p>
+<ul>
+<li>自然。</li>
+<li>樸。</li>
+<li>嬰兒。</li>
+<li>無欲。</li>
+<li>無知。</li>
+<li>柔弱。</li>
+<li>不爭。</li>
+</ul>
+<p>例如第五十五章：</p>
+<blockquote>
+<p>含德之厚，比於赤子。</p>
+</blockquote>
+<p>第五十一章：</p>
+<blockquote>
+<p>道生之，德畜之。</p>
+</blockquote>
+<p>第二十八章：</p>
+<blockquote>
+<p>常德乃足，復歸於樸。</p>
+</blockquote>
+<p>這些內容可以支持一種解釋：人若不被過度欲望、人工造作及社會競爭扭曲，就可能回復比較自然、樸實的生命狀態。</p>
+<p>但這與孟子所說的「性善」並不是完全相同的哲學命題。</p>
+<p>更重要的是，史丹佛哲學百科對老子倫理思想的分析特別指出，《道德經》並沒有採用早期中國哲學家經常使用的「性」（xing）概念來建立一套人性論。其倫理思想主要是從道、德、自然與無為的關係展開。</p>
+<h4><strong>3. 為什麼這種差異很重要？</strong></h4>
+<p>因為孟子與老子對人類問題的處理方向並不完全一樣。</p>
+<table>
+<thead>
+<tr>
+<th>比較項目</th>
+<th>孟子</th>
+<th>老子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>思想核心</td>
+<td>性善</td>
+<td>道與自然</td>
+</tr>
+<tr>
+<td>人類問題</td>
+<td>善端受到遮蔽</td>
+<td>欲望與人為造作造成失衡</td>
+</tr>
+<tr>
+<td>改善方式</td>
+<td>存心、養性、擴充四端</td>
+<td>去甚、去奢、去泰、無為</td>
+</tr>
+<tr>
+<td>道德理想</td>
+<td>仁義與王道</td>
+<td>自然、樸、柔、無爭</td>
+</tr>
+<tr>
+<td>對道德規範的態度</td>
+<td>積極建立仁義秩序</td>
+<td>警惕仁義禮智成為刻意造作的形式</td>
+</tr>
+</tbody>
+</table>
+<p>特別值得注意的是《道德經》第十八章：</p>
+<blockquote>
+<p>大道廢，有仁義；智慧出，有大偽。</p>
+</blockquote>
+<p>第十九章：</p>
+<blockquote>
+<p>絕仁棄義，民復孝慈。</p>
+</blockquote>
+<p>這些文字並不是在否定所有善良行為，而是在質疑：當社會必須不斷強調仁義、孝慈、聰明及道德規範時，是否正表示人類已經偏離自然狀態？</p>
+<p>因此，老子與孟子雖然都關心人類生命及社會秩序，卻不是使用相同的哲學基礎。</p>
+<p><strong>因此：吳靜宇將老子的道與孟子的性善論結合，是一種具有中國傳統哲學特色的會通詮釋，但不能因此認定老子原本就主張孟子的性善論。</strong></p>
+<h4><strong>四、第三個問題：吳靜宇對「無為」的解釋是否正確？</strong></h4>
+<p>這部分值得肯定，也值得保留一些批判。</p>
+<p>吳靜宇相當重視無為，並將它視為整部《道德經》的中心思想。</p>
+<p>他認為：</p>
+<ul>
+<li>道的本體是無為的。</li>
+<li>人應當回復內在清靜。</li>
+<li>人不應過度依靠私智與欲望。</li>
+<li>治國應順應民性，不應過度干預。</li>
+<li>人應由內在修養而自然發展出正確行為。</li>
+</ul>
+<p>這些觀點有不少符合《道德經》的重要思想。</p>
+<p>例如第三十七章：</p>
+<blockquote>
+<p>道常無為而無不為。侯王若能守之，萬物將自化。</p>
+</blockquote>
+<p>第五十七章：</p>
+<blockquote>
+<p>我無為而民自化，我好靜而民自正。</p>
+</blockquote>
+<p>第六十四章：</p>
+<blockquote>
+<p>為者敗之，執者失之。</p>
+</blockquote>
+<p>吳靜宇對無為的解釋，尤其在政治上反對過度干預、反對統治者以個人意志控制人民，這個方向是有根據的。</p>
+<p>但是，他有一個傾向：經常將無為的<strong>最終根據放在個人的內在修煉與體悟道體上</strong>。</p>
+<p>這樣會<strong>使老子的政治哲學及社會哲學，部分轉變成一套修身養性的心性哲學</strong>。</p>
+<h4><strong>無為不等於不做事</strong></h4>
+<p>這點必須特別強調。</p>
+<p>無為並不是：</p>
+<ul>
+<li>不工作。</li>
+<li>不負責任。</li>
+<li>不採取行動。</li>
+<li>不參與社會。</li>
+<li>不處理問題。</li>
+</ul>
+<p>它主要<strong>反對的是違反事物自身條件的強制性作為，以及以私欲、控制和刻意造作為出發點的行動</strong>。</p>
+<p>史丹佛哲學百科的解釋也指出，老子的無為不是完全不行動，而是反對自我中心欲望所驅動的行為，並且包含個人與政治層面的非強制性治理。</p>
+<p>這裡吳靜宇的方向基本正確，只是不能將無為過度收縮為靜坐、內觀或個人心靈修養。</p>
+<h4><strong>五、第四個問題：吳靜宇是否把佛教的修行思想融入老子？</strong></h4>
+<p>這是閱讀本書時不能忽略的另一個特色。</p>
+<p>吳靜宇並不隱瞞自己曾研究佛教。他在序言中提到自己曾著有《金剛經釋密》，而且在《經名解》及第一章的註釋中，多次將儒、釋、道三家放在同一個思想體系內解釋。</p>
+<p>例如，他將：</p>
+<ul>
+<li>儒家的「天命之謂性」。</li>
+<li>佛教的「如實」與「應如是住」。</li>
+<li>老子的「常無欲以觀其妙」。</li>
+</ul>
+<p>視為可以互相印證的思想。</p>
+<p>在他的解釋中，三家思想最深處其實都指向同一個真理：人必須去除妄念，回復內在本性，才能體會宇宙根本的真理。</p>
+<p>這種思想有沒有價值？</p>
+<p>有。</p>
+<p>但是，必須區分兩種不同的研究方法。</p>
+<p><strong>第一種：比較哲學。</strong></p>
+<p>研究儒、釋、道三家是否具有相通的思想，例如：</p>
+<ul>
+<li>如何處理欲望。</li>
+<li>如何認識自我。</li>
+<li>如何減少執著。</li>
+<li>如何達到內在平衡。</li>
+<li>如何理解生命與宇宙的關係。</li>
+</ul>
+<p>這是很有價值的研究。</p>
+<p><strong>第二種：歷史原意的考證。</strong></p>
+<p>研究老子當時使用某個字句究竟想表達什麼，是否真的包含佛教後來所發展出來的概念。</p>
+<p>這是完全不同的工作。</p>
+<p>例如，老子所說的「無欲」，可以與佛教的離欲思想比較，但不能因此直接認定老子的無欲就是佛教的無欲。</p>
+<p>同樣地，「無」與佛教的「空」也不能直接畫上等號。</p>
+<p>兩者有可供比較的哲學問題，但其思想脈絡、概念範圍及歷史背景並不相同。</p>
+<p><strong>因此，吳靜宇的三教會通，是這本書具有特色的地方，也是最容易使讀者誤以為老子原文已經包含後世儒佛思想的地方。</strong></p>
+<h4><strong>六、第五個問題：對照《道德經》八十一章，吳靜宇的整體思想是否一致？</strong></h4>
+<p>這裡要進一步從整部經典的思想結構來判斷。</p>
+<p>因此最有代表性的不是某一個字句，而是以下六組重要思想。</p>
+<h4><strong>1. 「無」與「有」：吳靜宇是否過度實體化了道？</strong></h4>
+<p>《道德經》第十一章：</p>
+<blockquote>
+<p>三十輻共一轂，當其無，有車之用。</p>
+<p>埏埴以為器，當其無，有器之用。</p>
+<p>鑿戶牖以為室，當其無，有室之用。</p>
+</blockquote>
+<p>這一章非常重要。</p>
+<p>老子不是只在說宇宙有一個無形本體，而是在說明：</p>
+<p><strong>空無所具有的功能，往往比具體存在的東西更重要。</strong></p>
+<p><strong>車輪的中心必須有空間，器皿必須有容納的空間，房屋必須有可以使用的空間</strong>。</p>
+<p>這裡的<strong>「無」不是單純的不存在，而是讓事物得以發揮功能的重要條件</strong>。</p>
+<p>吳靜宇將這一觀念放入道體與德用的體用架構中，試圖建立一套宇宙本體論。這個方向有哲學上的可理解性。</p>
+<p>但是，他的解釋有時會使「無」變成一個隱藏在萬物背後、具有固定性質的實體。</p>
+<p>這就產生一個問題：</p>
+<p>如果「無」已經被定義成一個具有確定性質的東西，那麼它是否還真正具有老子所強調的不可名、不可執著及無限可能性？</p>
+<p>這也是王弼注老子時特別重視的問題。</p>
+<p>王弼的「以無為本」，並不是在宇宙中再設立一個看不見的物體，而是<strong>從無的角度理解萬物的成立條件</strong>。</p>
+<p>國際學術研究對王弼的詮釋也特別指出，<strong>無不宜簡單理解成一個具有形體的本體物質</strong>。</p>
+<h4><strong>2. 「反者道之動」：吳靜宇的解釋是否掌握老子的核心？</strong></h4>
+<p>第四十章：</p>
+<blockquote>
+<p>反者道之動，弱者道之用。</p>
+</blockquote>
+<p>這句話是老子哲學中非常重要的思想。</p>
+<p>它不是單純叫人謙虛或退讓。</p>
+<p>它涉及整個宇宙與事物變化的規律：</p>
+<ul>
+<li>事物發展到極端，可能轉向相反方向。</li>
+<li>強盛之中包含衰弱的條件。</li>
+<li>柔弱並不等於沒有力量。</li>
+<li>退讓不一定是失敗。</li>
+<li>過度擴張可能造成反效果。</li>
+</ul>
+<p>吳靜宇將「反」解釋為道體由靜而動的變化，並進一步建立道體與道用的關係。</p>
+<p>這個解釋抓到了老子重視反向變化的特色，但把「反」主要理解成道體發生作用的動態過程，仍然略嫌狹窄。</p>
+<p>在此更值得強調的是：</p>
+<p>老子不是要吾人尋找一個永遠不變的靜止狀態，而是要吾人認識事物在變化過程中所包含的相反條件。</p>
+<p>這對現代企業管理、科技創新、經濟發展乃至國際政治，都有相當重要的啟發。</p>
+<h4><strong>3. 「上德不德」：老子的德與傳統道德是否相同？</strong></h4>
+<p>第三十八章：</p>
+<blockquote>
+<p>上德不德，是以有德。</p>
+<p>下德不失德，是以無德。</p>
+<p>上德無為而無以為。</p>
+<p>上仁為之而無以為。</p>
+<p>上義為之而有以為。</p>
+<p>上禮為之而莫之應，則攘臂而扔之。</p>
+</blockquote>
+<p>這一章是判斷吳靜宇是否真正掌握老子思想的重要依據。</p>
+<p>老子在這裡不是單純讚揚道德。</p>
+<p>而是在區分不同層次的德：</p>
+<ul>
+<li>最高的德，不刻意表現自己有德。</li>
+<li>次一等的德，刻意維持自己的德行。</li>
+<li>仁、義、禮逐漸成為有意識的行為規範。</li>
+<li>當禮制得不到回應，甚至需要強制推行時，便顯示社會已經出現問題。</li>
+</ul>
+<p>這裡存在一個很深的哲學問題：</p>
+<p><strong>真正符合自然的德，是否必須依靠外在的道德標準才能成立？</strong></p>
+<p>老子的回答顯然是否定的。</p>
+<p>吳靜宇則比較傾向於將德理解為道在天地及人類身上的善良表現，並且將它與傳統道德、倫理及修齊治平的觀念結合。</p>
+<p>這個解釋在傳統倫理教育上很有意義，但有可能削弱第三十八章對仁義禮制的批判力。</p>
+<p>因此，這是本書另一個相當重要的偏差。</p>
+<h4><strong>4. 「知足」、「知止」：這部分的解釋相當接近老子</strong></h4>
+<p>第四十四章：</p>
+<blockquote>
+<p>知足不辱，知止不殆，可以長久。</p>
+</blockquote>
+<p>第四十六章：</p>
+<blockquote>
+<p>禍莫大於不知足，咎莫大於欲得。</p>
+</blockquote>
+<p>這些思想與吳靜宇對現代物質文明的批判非常契合。</p>
+<p>該書認為，人類不斷追求物質、地位、權力與享樂，最後反而使自己失去安定。</p>
+<p>這與老子的思想有直接關係。</p>
+<p>尤其在今天的經濟社會中，企業不斷追求市場占有率，國家不斷追求經濟與軍事優勢，個人不斷追求財富及消費能力，都可能忽略成長所帶來的反作用。</p>
+<p>這裡吳靜宇不只是將老子解釋成一位古代哲學家，而是試圖讓老子的思想對現代社會發揮作用。</p>
+<p>也正是本書相當值得肯定的地方。</p>
+<h4><strong>5. 「為政」：吳靜宇是否真正理解老子的政治哲學？</strong></h4>
+<p>第五十七章：</p>
+<blockquote>
+<p>我無為而民自化。</p>
+<p>我好靜而民自正。</p>
+<p>我無事而民自富。</p>
+<p>我無欲而民自樸。</p>
+</blockquote>
+<p>吳靜宇的解釋是，統治者應減少個人意志的干預，不要以過度的政治措施、繁瑣規章及個人私智管理人民。</p>
+<p>他也反覆強調：</p>
+<p>政治秩序的根本，在於統治者本身能否順道而行。</p>
+<p>這與老子反對過度統治的思想相當接近。</p>
+<p>不過，這裡也必須注意：</p>
+<p>老子並不是單純要求統治者成為一位道德高尚的人。</p>
+<p>他更進一步質疑，統治者為什麼要不斷以自己的意志改造人民？</p>
+<p>如果政治制度、法律、獎懲及行政措施過度複雜，人民便會發展出相應的應付、競爭與欺瞞行為。</p>
+<p>這是一種制度與人性相互作用的觀察。</p>
+<p>它比單純要求執政者修身養性更具有政治哲學的深度。</p>
+<h4><strong>6. 「小國寡民」：這是老子的退化思想嗎？</strong></h4>
+<p>第八十章：</p>
+<blockquote>
+<p>小國寡民。</p>
+<p>使有什伯之器而不用。</p>
+<p>使民重死而不遠徙。</p>
+<p>雖有舟輿，無所乘之。</p>
+<p>雖有甲兵，無所陳之。</p>
+</blockquote>
+<p>這一章<strong>經常被誤解為老子反對科技、交通及社會發展</strong>。</p>
+<p>其實應該更仔細地理解。</p>
+<p>老子在這裡描繪的是一個理想社會：</p>
+<ul>
+<li>不以無止境的物質消費為目標。</li>
+<li>不以武力擴張為國家發展方向。</li>
+<li>人民可以安居樂業。</li>
+<li>不需要為了追求利益而不斷遷徙。</li>
+<li>不需要藉由複雜的制度與競爭維持生活。</li>
+</ul>
+<p>吳靜宇對這個方向的解釋，與他對物質文明的批判一致。</p>
+<p>但不能因此認定老子主張人類應停止一切技術進步。</p>
+<p>更合理的理解是：<strong>技術與制度應當服務於生命，而不是反過來使生命成為技術、制度及物質競爭的附屬品</strong>。</p>
+<h4><strong>七、與王弼、河上公及現代國際老子研究比較</strong></h4>
+<p>這部分可以幫助吾人看清楚吳靜宇在整個老子注釋傳統中的位置。</p>
+<p><strong>1. 王弼（226–249）</strong></p>
+<p>以無為本，重視無與有、本體與現象的關係。其注釋具有高度哲學抽象性，特別強調道不能被理解成普通的存在物。</p>
+<p><strong>2. 河上公</strong></p>
+<p>傳統河上公注重身國同治、養生、精氣及修身實踐，將老子思想運用於個人生命與政治治理。</p>
+<p><strong>3. 現代國際老子研究</strong></p>
+<p>重視出土文獻、文字訓詁、歷史脈絡、思想層次，以及道、德、無、自然與無為的關係，不預先假定整部經典只有一種哲學解釋。</p>
+<p><strong>4. 吳靜宇《老子義疏註》</strong></p>
+<p>以道體、德用為核心，結合王弼與河上公的經文版本及思想資源，再融入儒佛思想、性善觀念與個人修養，建立一套完整的實踐哲學。</p>
+<p>這四種研究取向並不完全相同。</p>
+<p>尤其值得注意的是，吳靜宇自己就說明採用了河上公與王弼兩種經文版本。</p>
+<p>因此，不能簡單把他的註釋當作王弼注或河上公注的延伸。</p>
+<p>他其實已經建立了一套自己的思想體系。</p>
+<h4><strong>一個重要的歷史背景</strong></h4>
+<p>時至今日，不能再把《道德經》當成一位作者在某一時間一次完成、文字完全固定的作品來研究。</p>
+<p>郭店楚簡、馬王堆帛書等出土文獻顯示，早期《老子》文本存在不同編排及內容形態。</p>
+<p>學界對其形成過程仍有不同看法，普遍認為相關思想材料在戰國時期逐漸流傳、累積，後來才形成接近今天所見的文本。</p>
+<p>這代表對「老子原意」必須保留一定程度的歷史謹慎。</p>
+<p>不能只依照後來通行的八十一章版本，再把每一章都解釋成一套從頭到尾毫無矛盾的完整哲學系統。</p>
+<h4><strong>八、從國際學術研究角度，這本書最需要修正的五個地方</strong></h4>
+<p>綜合前面的比較，如果要把《老子義疏註》提升為更接近現代學術標準的老子研究著作，至少有五個地方值得重新處理。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>吳靜宇的主要解釋</th>
+<th>建議修正方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>道的本體</td>
+<td>宇宙最高主宰、無極真理</td>
+<td><strong>區分宇宙生成根源與超越存在的本體問題</strong></td>
+</tr>
+<tr>
+<td>德的意義</td>
+<td>道所表現的善良、倫理行為</td>
+<td><strong>同時保留德作為道的內在力量及生命表現的意義</strong></td>
+</tr>
+<tr>
+<td>人性</td>
+<td>道在人身上的表現就是善性</td>
+<td><strong>不應直接把孟子性善論當作老子的人性論</strong></td>
+</tr>
+<tr>
+<td>無為</td>
+<td>清靜、內觀、修身、順道</td>
+<td><strong>加強非強制行動、政治治理及自然運作的解釋</strong></td>
+</tr>
+<tr>
+<td>自然</td>
+<td>天理、人性及合理秩序</td>
+<td><strong>回到自然而然、自身如此的原始概念，不預設固定道德標準</strong></td>
+</tr>
+</tbody>
+</table>
+<p>其中，最需要注意的是「道、德、性、善」四者之間的關係。</p>
+<p>吳靜宇的基本架構是：</p>
+<p><strong>道</strong></p>
+<p>宇宙本體、萬物根源</p>
+<p><strong>德</strong></p>
+<p>道的作用、萬物生發的力量</p>
+<p><strong>性</strong></p>
+<p>道在人身上的表現</p>
+<p><strong>善</strong></p>
+<p>人依循本性而發揮的良善行為</p>
+<p>這是一套相當完整的儒道會通哲學。</p>
+<p>但是，如果要忠實呈現《道德經》，建議改成：</p>
+<p><strong>道</strong></p>
+<p><strong>不可完全名言化的根源與運行之理</strong></p>
+<p><strong>德</strong></p>
+<p><strong>道在具體生命與事物中的內在力量及表現</strong></p>
+<p><strong>自然與無為</strong></p>
+<p><strong>生命及事物依其自身條件而發展，不受過度干預</strong></p>
+<p><strong>樸、柔、不爭、知足</strong></p>
+<p><strong>人與社會依循道所展現的實踐方式</strong></p>
+<p>這樣的結構比較不會預先將老子轉化為孟子的性善論或佛教的修行論。</p>
+<h4><strong>九、這本書究竟有多少價值？應如何評價？</strong></h4>
+<p>可分成三個層面。</p>
+<h4><strong>第一層：作為老子原典研究</strong></h4>
+<p>這本書有一定參考價值，但不能當作判斷老子原意的唯一依據。</p>
+<p>原因包括：</p>
+<ol>
+<li>沒有以出土文獻及文字學考證作為主要研究方法。</li>
+<li>將不同注本混合使用，雖然有利閱讀，卻需要更明確的異文對照。</li>
+<li>將作者自己的章名、摘要及哲學推論加入經文解釋。</li>
+<li>將儒佛思想融入老子原文，容易造成思想年代及概念來源的混淆。</li>
+</ol>
+<h4><strong>第二層：作為中國傳統哲學的會通著作</strong></h4>
+<p>這是本書相當值得肯定的部分。</p>
+<p>作者試圖建立道、德、天理、人性、良知及善行之間的關係。</p>
+<p>這種研究方式，可以讓讀者理解中國傳統哲學如何嘗試將宇宙論、人生哲學、倫理學與修養方法結合。</p>
+<p>它不只是翻譯古文，而是試圖回答：</p>
+<p>人為什麼應當減少欲望？</p>
+<p>人為什麼不應該過度追求名利？</p>
+<p>人如何才能與自然及社會保持和諧？</p>
+<p>這些問題至今仍然值得研究。</p>
+<h4><strong>第三層：作為現代人生與社會哲學</strong></h4>
+<p>這是本書最有實際價值的部分。</p>
+<p>作者對物質主義、過度競爭、名利追逐、社會道德失衡的批判，確實可以與老子的許多思想相互印證。</p>
+<p>但也要避免另一個極端：</p>
+<p>不能因為科技發展、企業經營、人工智慧或經濟競爭會產生問題，就認定所有物質進步都是錯誤的。</p>
+<p>老子真正值得思考的，是<strong>如何避免人的欲望與控制意志破壞自然秩序</strong>。</p>
+<p>這比單純反對進步更深刻。</p>
+<h4><strong>十、如果以真正理解老子原意為目標，建議重新建立一套研究架構</strong></h4>
+<p>最好的方式，不是直接否定吳靜宇，而是把他的著作作為一種現代詮釋，再與原典及歷代注釋交叉檢驗。</p>
+<p>可以建立以下五個研究層次：</p>
+<h4><strong>老子哲學五層研究架構</strong></h4>
+<ol>
+<li>
+<p><strong>第一層：原典與版本</strong></p>
+<p>研究郭店楚簡、馬王堆帛書、王弼本、河上公本的異同。</p>
+<p>目的：確認文字、章節與版本問題。</p>
+</li>
+<li>
+<p><strong>第二層：老子核心哲學</strong></p>
+<p>研究道、德、無、有、自然、無為、反者道之動。</p>
+<p>目的：理解老子自己的概念系統。</p>
+</li>
+<li>
+<p><strong>第三層：歷代注釋比較</strong></p>
+<p>比較王弼、河上公、蘇轍、憨山德清及其他重要注家的詮釋。</p>
+<p>目的：了解不同時代如何理解老子。</p>
+</li>
+<li>
+<p><strong>第四層：中西比較哲學</strong></p>
+<p>比較老子與孟子、莊子、佛教，以及西方自然哲學、本體論、倫理學。</p>
+<p>目的：區分思想相似性與歷史上的直接影響。</p>
+</li>
+<li>
+<p><strong>第五層：現代應用</strong></p>
+<p>將老子思想應用於人工智慧、企業經營、經濟競爭、政治治理、生態環境及個人生活。</p>
+<p>目的：使老子思想能夠在現代社會繼續發揮作用。</p>
+</li>
+</ol>
+<h4><strong>十一、最後的總結：吳靜宇筆下的老子，究竟是不是老子？</strong></h4>
+<p>這個問題分成四個判斷。</p>
+<table>
+<thead>
+<tr>
+<th>評論項目</th>
+<th>判斷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>對知足、寡欲、柔弱、不爭的理解</td>
+<td>大致符合老子思想</td>
+</tr>
+<tr>
+<td>對無為及自然的理解</td>
+<td>基本方向正確，但有內在修養化的傾向</td>
+</tr>
+<tr>
+<td>對道與德的本體論解釋</td>
+<td>有合理的哲學根據，但部分超出經文能直接支持的範圍</td>
+</tr>
+<tr>
+<td>對性善、良知及儒佛會通的解釋</td>
+<td>屬於作者自己的哲學綜合，不宜當成老子的歷史原意</td>
+</tr>
+</tbody>
+</table>
+<p>最後再提出一個更深層的觀察。</p>
+<p><strong>吳靜宇最重視的是「如何透過老子恢復人類原本的善良本性」；老子最值得深入研究的，則是「人類為什麼總是因為自己的認知、欲望及刻意作為，破壞了原本可以自然運行的秩序」。</strong></p>
+<p>兩者看似接近，實際上有不同的哲學起點。</p>
+<p>吳靜宇傾向於從一個已經存在的善良本體，推導出人類應有的道德行為。</p>
+<p>老子則<strong>不急於替人類設定一套絕對善惡標準，而是透過對立、反轉、柔弱、無為及自然，讓人重新檢視自己對世界的認識是否正確</strong>。</p>
+<p>這也解釋了為什麼老子會說：</p>
+<blockquote>
+<p>天下皆知美之為美，斯惡已。</p>
+<p>皆知善之為善，斯不善已。</p>
+</blockquote>
+<p>這不是一般勸人向善的道德說教，而是<strong>對人類建立價值標準、執著於分別及刻意追求善的方式提出深刻質疑</strong>。</p>
+<p><strong>老子的思想有時甚至會讓一個自認為善良、正確、聰明的人，重新懷疑自己究竟是不是正在做一件違反自然的事情</strong>。</p>
+<p>這種反省能力，正是《道德經》歷經兩千多年仍然具有哲學生命力的重要原因。</p>
+<p><strong>因此，最後的結論是：吳靜宇《老子義疏註》不是一部可以完全代表老子原意的註釋書，而是一部以老子為根基，融入儒家性善論、佛教修養思想及作者個人宇宙觀的現代哲學詮釋著作。</strong></p>
+<p>閱讀它，應當珍惜其思想啟發，但不能放棄對原典的獨立判斷。</p>
+<p>真正深入研究老子，不是先相信某一位注家已經掌握了道，而是要像老子所提醒的那樣，不因為某個名稱、某種學說或某位權威的解釋，就停止自己的觀察與思考。</p>
+<h4><strong>接下來最值得做的一項研究</strong></h4>
+<p>這本《老子義疏註》有五千多行的完整內容，值得進一步進行逐章校勘與哲學比較，而不只是停留在全書總評。</p>
+<p>建議以八十一章為基礎，製作一份真正具有研究價值的《老子原意與吳靜宇註釋逐章比較研究》。</p>
+<p>每章固定比較：</p>
+<ol>
+<li>老子原文及不同版本異文。</li>
+<li>吳靜宇的章旨、經文解釋及摘要。</li>
+<li>王弼注的解釋。</li>
+<li>河上公注的解釋。</li>
+<li>現代國際學術研究的解釋。</li>
+<li>吳靜宇是否加入儒家、佛教或個人思想。</li>
+<li>哪些部分符合原意，哪些部分屬於延伸詮釋。</li>
+</ol>
+<p>如此才能真正回答一個重要問題：</p>
+<p><strong>吳靜宇是否重新發現了老子的哲學，還是透過老子的文字，建立了另一套屬於二十世紀中國人的哲學？</strong></p>
+<p>這才是研究這本書最值得深入追尋的方向。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="道德經.html">Previous: 道德經</a></div>
+<div class="next"><a href="植物繁殖.html">Next: 植物繁殖</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
